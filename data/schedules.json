@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:27:09.832Z",
+ "updated": "2026-12-01T04:26:47.940Z",
  "leagues": {
   "RKL": {
    "A divizionas": [
@@ -118,14 +118,6 @@
     {
      "date": "2026-12-11",
      "time": "19:00",
-     "home": "Prienų „Tikodenta“",
-     "away": "BC „Sendvaris“",
-     "venue": "Prienų sporto ir laisvalaikio centras Pramonės g. 20, Prienai",
-     "url": "https://www.rkl.lt/rungtynes/2913719/"
-    },
-    {
-     "date": "2026-12-11",
-     "time": "19:00",
      "home": "Vytauto Didžiojo universitetas",
      "away": "Kauno „Žalgiris-3“",
      "venue": "VDU Valdo Adamkaus sporto centras Studentų g. 9A, Akademija, Kauno raj.",
@@ -157,11 +149,11 @@
     },
     {
      "date": "2026-12-11",
-     "time": "19:30",
-     "home": "BC „Širvintos-UHB Group“",
-     "away": "LCC Tarptautinis Universitetas",
-     "venue": "Širvintų sporto centras Kalnalaukio g. 41, Širvintos",
-     "url": "https://www.rkl.lt/rungtynes/2913720/"
+     "time": "19:00",
+     "home": "Prienų „Tikodenta“",
+     "away": "BC „Sendvaris“",
+     "venue": "Prienų sporto ir laisvalaikio centras Pramonės g. 20, Prienai",
+     "url": "https://www.rkl.lt/rungtynes/2913719/"
     },
     {
      "date": "2026-12-11",
@@ -172,12 +164,12 @@
      "url": "https://www.rkl.lt/rungtynes/2913722/"
     },
     {
-     "date": "2026-12-12",
-     "time": "14:00",
-     "home": "BC „Sendvaris“",
-     "away": "Birštono „Milasta“",
-     "venue": "Klaipėdos r. Sendvario „Saulės” mokykla Agilos g. 12, Trušeliai",
-     "url": "https://www.rkl.lt/rungtynes/2913731/"
+     "date": "2026-12-11",
+     "time": "19:30",
+     "home": "BC „Širvintos-UHB Group“",
+     "away": "LCC Tarptautinis Universitetas",
+     "venue": "Širvintų sporto centras Kalnalaukio g. 41, Širvintos",
+     "url": "https://www.rkl.lt/rungtynes/2913720/"
     },
     {
      "date": "2026-12-12",
@@ -202,6 +194,14 @@
      "away": "Joniškio „Delikatesas“",
      "venue": "Trakų sporto centras Birutės g. 44, Trakai",
      "url": "https://www.rkl.lt/rungtynes/2913742/"
+    },
+    {
+     "date": "2026-12-12",
+     "time": "14:00",
+     "home": "BC „Sendvaris“",
+     "away": "Birštono „Milasta“",
+     "venue": "Klaipėdos r. Sendvario „Saulės” mokykla Agilos g. 12, Trušeliai",
+     "url": "https://www.rkl.lt/rungtynes/2913731/"
     },
     {
      "date": "2026-12-12",
@@ -245,7 +245,7 @@
     },
     {
      "date": "2026-12-13",
-     "time": "15:00",
+     "time": "15:10",
      "home": "Akmenės raj. sporto centras",
      "away": "Kazlų Rūdos SC „Ataka-Danilus“",
      "venue": "",
@@ -350,18 +350,18 @@
     {
      "date": "2026-12-19",
      "time": "15:00",
-     "home": "Raseinių „Raseiniai“",
-     "away": "Akmenės raj. sporto centras",
-     "venue": "Karpynės sporto arena Karpynės g. 2, Gabšių k., Raseinių raj.",
-     "url": "https://www.rkl.lt/rungtynes/2913751/"
-    },
-    {
-     "date": "2026-12-19",
-     "time": "15:00",
      "home": "Kazlų Rūdos SC „Ataka-Danilus“",
      "away": "Joniškio „Delikatesas“",
      "venue": "Kazlų Rūdos sporto centras S. Daukanto g. 18, Kazlų Rūda",
      "url": "https://www.rkl.lt/rungtynes/2913752/"
+    },
+    {
+     "date": "2026-12-19",
+     "time": "15:00",
+     "home": "Raseinių „Raseiniai“",
+     "away": "Akmenės raj. sporto centras",
+     "venue": "Karpynės sporto arena Karpynės g. 2, Gabšių k., Raseinių raj.",
+     "url": "https://www.rkl.lt/rungtynes/2913751/"
     },
     {
      "date": "2026-12-20",
@@ -2137,7 +2137,7 @@
     },
     {
      "date": "2026-12-05",
-     "time": "18:00",
+     "time": "19:00",
      "home": "Varėnos „KRS“",
      "away": "Vytauto Didžiojo universiteto sporto studijos",
      "venue": "Varėnos Ąžuolo gimnazija J. Basanavičiaus g. 33, Varėna",
@@ -2202,14 +2202,6 @@
     {
      "date": "2026-12-18",
      "time": "19:00",
-     "home": "SKM-Vilniaus „Rytas“",
-     "away": "Kauno raj. „Tornado KM-Tauras“",
-     "venue": "Vilniaus Gabijos Progimnazija Gabijos g. 2C, Vilnius",
-     "url": "https://www.rkl.lt/rungtynes/2907001/"
-    },
-    {
-     "date": "2026-12-18",
-     "time": "19:00",
      "home": "Kėdainių sporto centras",
      "away": "Ukmergės „SC-Jusema“",
      "venue": "Kėdainių sporto centras Parko g. 4, Vilainių sen., Kėdainių raj. sav",
@@ -2222,6 +2214,14 @@
      "away": "Vytauto Didžiojo universiteto sporto studijos",
      "venue": "LKPB sporto salė Griunvaldo g. 16, Kaunas",
      "url": "https://www.rkl.lt/rungtynes/2907000/"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "19:00",
+     "home": "SKM-Vilniaus „Rytas“",
+     "away": "Kauno raj. „Tornado KM-Tauras“",
+     "venue": "Vilniaus Gabijos Progimnazija Gabijos g. 2C, Vilnius",
+     "url": "https://www.rkl.lt/rungtynes/2907001/"
     },
     {
      "date": "2027-01-08",
@@ -3393,22 +3393,6 @@
    "U19 vaikinai": [],
    "U18 vaikinai": [
     {
-     "date": "2026-11-30",
-     "time": "18:15",
-     "home": "Vilniaus KM II",
-     "away": "NKA I - Hegelmann Litauen",
-     "venue": "Vilniaus KM, NBA salė (1 salė)",
-     "url": "https://mkl.lt/league/603/game/5238782?seasonId=132908"
-    },
-    {
-     "date": "2026-11-30",
-     "time": "18:45",
-     "home": "Panevėžio SC-NTA \"21 amžius\"",
-     "away": "NKA-Perlas - Coffee loft",
-     "venue": "Panevėžio Beržų sporto salė",
-     "url": "https://mkl.lt/league/603/game/5238784?seasonId=132908"
-    },
-    {
      "date": "2026-12-01",
      "time": "18:30",
      "home": "VKKM I-Neptūnas",
@@ -4220,7 +4204,7 @@
     },
     {
      "date": "2026-12-23",
-     "time": "18:30",
+     "time": "15:00",
      "home": "Nacionalinė KA I",
      "away": "Sostinės KM I - Sportland",
      "venue": "Lietuvos policijos mokykla",
@@ -6979,14 +6963,6 @@
    ],
    "U13 vaikinai": [
     {
-     "date": "2026-11-28",
-     "time": "11:00",
-     "home": "Sostinės KM I - Profitus",
-     "away": "KA „Žalgiris“ I - Poka Group",
-     "venue": "Pilaitės gimnazija",
-     "url": "https://mkl.lt/league/643/game/5237050?seasonId=132899"
-    },
-    {
      "date": "2026-12-05",
      "time": "11:30",
      "home": "Nacionalinė KA I - Gym+",
@@ -7001,14 +6977,6 @@
      "away": "KA „Žalgiris“ I - Poka Group",
      "venue": "Klaipėdos Universitetas",
      "url": "https://mkl.lt/league/643/game/5237061?seasonId=132899"
-    },
-    {
-     "date": "2026-12-06",
-     "time": "12:00",
-     "home": "Tauragės SC",
-     "away": "VKKM I-Neptūnas",
-     "venue": "Tauragės SC \"Bastilijos\" SK",
-     "url": "https://mkl.lt/league/643/game/5237067?seasonId=132899"
     },
     {
      "date": "2026-12-06",
@@ -7035,6 +7003,14 @@
      "url": "https://mkl.lt/league/643/game/5237069?seasonId=132899"
     },
     {
+     "date": "2026-12-06",
+     "time": "16:00",
+     "home": "Tauragės SC",
+     "away": "VKKM I-Neptūnas",
+     "venue": "Tauragės SC \"Bastilijos\" SK",
+     "url": "https://mkl.lt/league/643/game/5237067?seasonId=132899"
+    },
+    {
      "date": "2026-12-09",
      "time": "17:30",
      "home": "Raseinių KKSC",
@@ -7051,8 +7027,8 @@
      "url": "https://mkl.lt/league/643/game/5237058?seasonId=132899"
     },
     {
-     "date": "2026-12-12",
-     "time": "11:30",
+     "date": "2026-12-10",
+     "time": "17:30",
      "home": "Nacionalinė KA I - Gym+",
      "away": "Klaipėdos KM I - UAB Autopoliklinika",
      "venue": "Lietuvos policijos mokykla",
@@ -7662,14 +7638,6 @@
    "U12 vaikinai": [],
    "U18 merginos": [
     {
-     "date": "2026-11-27",
-     "time": "17:00",
-     "home": "Panevėžio SC/RSSG I",
-     "away": "VKKM I-Neptūnas",
-     "venue": "Panevėžio Beržų sporto salė",
-     "url": "https://mkl.lt/league/563/game/5239139?seasonId=132907"
-    },
-    {
      "date": "2026-12-12",
      "time": "14:00",
      "home": "Šiaulių KA „Saulė“ I ŠSG",
@@ -7679,10 +7647,10 @@
     },
     {
      "date": "2026-12-13",
-     "time": "13:00",
+     "time": "12:00",
      "home": "Vilniaus KM I - Kibirkštis",
      "away": "Panevėžio SC/RSSG I",
-     "venue": "Vilniaus KM, NBA salė (1 salė)",
+     "venue": "Vilniaus KM",
      "url": "https://mkl.lt/league/563/game/5239145?seasonId=132907"
     },
     {
