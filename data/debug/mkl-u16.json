@@ -17,38 +17,6 @@
   },
   {
    "cells": [
-    "2026-12-02 16:00",
-    "045",
-    "Sostinės KM II - Ledvance",
-    "",
-    "VKKM II-Neptūnas",
-    "\"Aerottoria\" arena"
-   ],
-   "links": [
-    "https://mkl.lt/league/613/game/5238110?seasonId=132905",
-    "https://mkl.lt/league/613/team/432127/?seasonId=132905",
-    "https://mkl.lt/league/613/game/5238110?seasonId=132905",
-    "https://mkl.lt/league/613/team/432025/?seasonId=132905"
-   ]
-  },
-  {
-   "cells": [
-    "2026-12-02 17:15",
-    "040",
-    "Tornado KM I",
-    "",
-    "Vilniaus KM I",
-    "Kauno energijos sp.s."
-   ],
-   "links": [
-    "https://mkl.lt/league/613/game/5238121?seasonId=132905",
-    "https://mkl.lt/league/613/team/432022/?seasonId=132905",
-    "https://mkl.lt/league/613/game/5238121?seasonId=132905",
-    "https://mkl.lt/league/613/team/432061/?seasonId=132905"
-   ]
-  },
-  {
-   "cells": [
     "2026-12-03 17:00",
     "048",
     "Ukmergės SC - Jusema",
@@ -65,6 +33,22 @@
   },
   {
    "cells": [
+    "2026-12-04 15:00",
+    "047",
+    "Vilniaus KM I",
+    "",
+    "VKKM I-Neptūnas",
+    "Vilniaus KM"
+   ],
+   "links": [
+    "https://mkl.lt/league/613/game/5238116?seasonId=132905",
+    "https://mkl.lt/league/613/team/432061/?seasonId=132905",
+    "https://mkl.lt/league/613/game/5238116?seasonId=132905",
+    "https://mkl.lt/league/613/team/432024/?seasonId=132905"
+   ]
+  },
+  {
+   "cells": [
     "2026-12-04 17:30",
     "046",
     "Panevėžio SC/RSSG",
@@ -77,22 +61,6 @@
     "https://mkl.lt/league/613/team/431992/?seasonId=132905",
     "https://mkl.lt/league/613/game/5238113?seasonId=132905",
     "https://mkl.lt/league/613/team/432001/?seasonId=132905"
-   ]
-  },
-  {
-   "cells": [
-    "2026-12-04 18:15",
-    "047",
-    "Vilniaus KM I",
-    "",
-    "VKKM I-Neptūnas",
-    "Vilniaus KM"
-   ],
-   "links": [
-    "https://mkl.lt/league/613/game/5238116?seasonId=132905",
-    "https://mkl.lt/league/613/team/432061/?seasonId=132905",
-    "https://mkl.lt/league/613/game/5238116?seasonId=132905",
-    "https://mkl.lt/league/613/team/432024/?seasonId=132905"
    ]
   },
   {
@@ -317,6 +285,38 @@
     "https://mkl.lt/league/613/team/432061/?seasonId=132905",
     "https://mkl.lt/league/613/game/5238123?seasonId=132905",
     "https://mkl.lt/league/613/team/432141/?seasonId=132905"
+   ]
+  },
+  {
+   "cells": [
+    "2026-12-19 13:00",
+    "056",
+    "Sostinės KM II - Ledvance",
+    "",
+    "VKKM I-Neptūnas",
+    "Vilniaus Gabijos progimn."
+   ],
+   "links": [
+    "https://mkl.lt/league/613/game/5238117?seasonId=132905",
+    "https://mkl.lt/league/613/team/432127/?seasonId=132905",
+    "https://mkl.lt/league/613/game/5238117?seasonId=132905",
+    "https://mkl.lt/league/613/team/432024/?seasonId=132905"
+   ]
+  },
+  {
+   "cells": [
+    "2026-12-23 16:30",
+    "037",
+    "VKKM II-Neptūnas",
+    "",
+    "Sostinės KM I - Gealan",
+    "V.Knašiaus KM"
+   ],
+   "links": [
+    "https://mkl.lt/league/613/game/5238124?seasonId=132905",
+    "https://mkl.lt/league/613/team/432025/?seasonId=132905",
+    "https://mkl.lt/league/613/game/5238124?seasonId=132905",
+    "https://mkl.lt/league/613/team/432125/?seasonId=132905"
    ]
   }
  ]
