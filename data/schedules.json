@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T04:42:25.399Z",
+ "updated": "2026-12-04T03:52:44.701Z",
  "leagues": {
   "RKL": {
    "A divizionas": [
@@ -638,14 +638,6 @@
     {
      "date": "2027-01-22",
      "time": "19:30",
-     "home": "Kazlų Rūdos SC „Ataka-Danilus“",
-     "away": "Kauno „Žalgiris-3“",
-     "venue": "Kazlų Rūdos sporto centras S. Daukanto g. 18, Kazlų Rūda",
-     "url": "https://www.rkl.lt/rungtynes/2913775/"
-    },
-    {
-     "date": "2027-01-22",
-     "time": "19:30",
      "home": "BC „Širvintos-UHB Group“",
      "away": "Joniškio „Delikatesas“",
      "venue": "Širvintų sporto centras Kalnalaukio g. 41, Širvintos",
@@ -802,6 +794,14 @@
      "away": "BC „Sendvaris“",
      "venue": "Šilalės sporto ir laisvalaikio centras Kovo 11-osios g. 15, Šilalė",
      "url": "https://www.rkl.lt/rungtynes/2913802/"
+    },
+    {
+     "date": "2027-01-31",
+     "time": "15:00",
+     "home": "Kazlų Rūdos SC „Ataka-Danilus“",
+     "away": "Kauno „Žalgiris-3“",
+     "venue": "Kazlų Rūdos sporto centras S. Daukanto g. 18, Kazlų Rūda",
+     "url": "https://www.rkl.lt/rungtynes/2913775/"
     },
     {
      "date": "2027-02-05",
@@ -1623,19 +1623,19 @@
     },
     {
      "date": "2026-12-05",
-     "time": "14:00",
-     "home": "Švenčionėlių „Rida“",
-     "away": "Jonavos SC",
-     "venue": "Švenčionėlių Karaliaus Mindaugo gimnazija Mokyklos g. 24, Švenčionėliai",
-     "url": "https://www.rkl.lt/rungtynes/2906882/"
-    },
-    {
-     "date": "2026-12-05",
      "time": "15:00",
      "home": "Vilniaus KM",
      "away": "TransINVEST 2 – VRSC",
      "venue": "NBA arena Žemynos g. 14, Vilnius",
      "url": "https://www.rkl.lt/rungtynes/2906885/"
+    },
+    {
+     "date": "2026-12-05",
+     "time": "17:00",
+     "home": "Švenčionėlių „Rida“",
+     "away": "Jonavos SC",
+     "venue": "Ignalinos sporto ir pramogų centro sporto salė Vasario 16-osios g. 35, Ignalina",
+     "url": "https://www.rkl.lt/rungtynes/2906882/"
     },
     {
      "date": "2026-12-11",
@@ -2666,14 +2666,6 @@
      "url": "https://www.rkl.lt/rungtynes/2907105/"
     },
     {
-     "date": "2026-12-30",
-     "time": "19:00",
-     "home": "Šiaulių KA „Saulė-ŠSG“",
-     "away": "Lietuvos sporto universitetas",
-     "venue": "Krepšinio akademija „Saulė“ Pramonės g. 13, Šiauliai",
-     "url": "https://www.rkl.lt/rungtynes/2907075/"
-    },
-    {
      "date": "2027-01-08",
      "time": "19:00",
      "home": "Šiaulių KA „Saulė-ŠSG“",
@@ -2896,6 +2888,14 @@
      "away": "BC „Radviliškis“",
      "venue": "Kelmės sporto centras Janonio g. 11F-1, Kelmė",
      "url": "https://www.rkl.lt/rungtynes/2907135/"
+    },
+    {
+     "date": "2027-02-25",
+     "time": "18:30",
+     "home": "Šiaulių KA „Saulė-ŠSG“",
+     "away": "Lietuvos sporto universitetas",
+     "venue": "Krepšinio akademija „Saulė“ Pramonės g. 13, Šiauliai",
+     "url": "https://www.rkl.lt/rungtynes/2907075/"
     },
     {
      "date": "2027-02-26",
@@ -3987,14 +3987,6 @@
    ],
    "U17 vaikinai": [
     {
-     "date": "2026-12-03",
-     "time": "18:30",
-     "home": "KA „Žalgiris“ I - Paradis Liftai",
-     "away": "Telšių SRC I",
-     "venue": "Kauno KA \"Žalgiris\" (2 salė)",
-     "url": "https://mkl.lt/league/573/game/5238416?seasonId=132906"
-    },
-    {
      "date": "2026-12-05",
      "time": "12:00",
      "home": "Nacionalinė KA II",
@@ -4347,8 +4339,8 @@
      "url": "https://mkl.lt/league/573/game/5238489?seasonId=132906"
     },
     {
-     "date": "2027-02-18",
-     "time": "17:15",
+     "date": "2027-02-21",
+     "time": "12:00",
      "home": "Alytaus KA I - KRS",
      "away": "Panevėžio SC I - NTA \"21 amžius\"",
      "venue": "Alytaus Medicininės reab. ir SC",
@@ -4645,14 +4637,6 @@
    ],
    "U16 vaikinai": [
     {
-     "date": "2026-12-03",
-     "time": "17:00",
-     "home": "Ukmergės SC - Jusema",
-     "away": "NKA I - Festo Lietuva",
-     "venue": "Ukmergės \"Užupio\" p. m.",
-     "url": "https://mkl.lt/league/613/game/5238122?seasonId=132905"
-    },
-    {
      "date": "2026-12-04",
      "time": "15:00",
      "home": "Vilniaus KM I",
@@ -4942,6 +4926,14 @@
     },
     {
      "date": "2027-02-02",
+     "time": "16:00",
+     "home": "Ukmergės SC - Jusema",
+     "away": "Kretingos SM I",
+     "venue": "Ukmergės \"Užupio\" p. m.",
+     "url": "https://mkl.lt/league/613/game/5238152?seasonId=132905"
+    },
+    {
+     "date": "2027-02-02",
      "time": "17:30",
      "home": "Šiaulių KA „Saulė“ I - ŠSG",
      "away": "Tornado KM I",
@@ -4979,14 +4971,6 @@
      "away": "VKKM II-Neptūnas",
      "venue": "Kauno \"Žaliakalnio\" progimnazja",
      "url": "https://mkl.lt/league/613/game/5238149?seasonId=132905"
-    },
-    {
-     "date": "2027-02-07",
-     "time": "13:00",
-     "home": "Ukmergės SC - Jusema",
-     "away": "Kretingos SM I",
-     "venue": "Ukmergės \"Užupio\" p. m.",
-     "url": "https://mkl.lt/league/613/game/5238152?seasonId=132905"
     },
     {
      "date": "2027-02-10",
@@ -5375,14 +5359,6 @@
    ],
    "U15 vaikinai": [
     {
-     "date": "2026-12-03",
-     "time": "20:30",
-     "home": "KM Perkūnas - Vytrita",
-     "away": "Tornado KM I",
-     "venue": "KTU Chemijos rūmų sporto salė",
-     "url": "https://mkl.lt/league/623/game/5237772?seasonId=132903"
-    },
-    {
      "date": "2026-12-04",
      "time": "17:10",
      "home": "Nacionalinė KA I - Agave",
@@ -5397,14 +5373,6 @@
      "away": "Sostinės KM I - M.A.M.A.",
      "venue": "V.Knašiaus KM",
      "url": "https://mkl.lt/league/623/game/5237768?seasonId=132903"
-    },
-    {
-     "date": "2026-12-06",
-     "time": "17:00",
-     "home": "Kauno KA Snaiperis I",
-     "away": "Klaipėdos KM I - UNIQA",
-     "venue": "LSU sporto salė",
-     "url": "https://mkl.lt/league/623/game/5237776?seasonId=132903"
     },
     {
      "date": "2026-12-07",
@@ -5439,8 +5407,8 @@
      "url": "https://mkl.lt/league/623/game/5237763?seasonId=132903"
     },
     {
-     "date": "2026-12-12",
-     "time": "13:00",
+     "date": "2026-12-10",
+     "time": "19:00",
      "home": "KA \"Žalgiris\" I - Labas GAS",
      "away": "VKKM I-Neptūnas",
      "venue": "Kauno KA \"Žalgiris\"",
@@ -7665,6 +7633,14 @@
     },
     {
      "date": "2026-12-12",
+     "time": "11:00",
+     "home": "Vilniaus KM II - Kibirkštis",
+     "away": "KA „Žalgiris“ I",
+     "venue": "Vilniaus KM",
+     "url": "https://mkl.lt/league/593/game/5239023?seasonId=132904"
+    },
+    {
+     "date": "2026-12-12",
      "time": "12:00",
      "home": "Šiaulių KA „Saulė“ I-Domo baldai",
      "away": "Panevėžio SC",
@@ -7678,14 +7654,6 @@
      "away": "VKKM I-Neptūnas",
      "venue": "Vilniaus KM",
      "url": "https://mkl.lt/league/593/game/5239020?seasonId=132904"
-    },
-    {
-     "date": "2026-12-12",
-     "time": "15:00",
-     "home": "Vilniaus KM II - Kibirkštis",
-     "away": "KA „Žalgiris“ I",
-     "venue": "Vilniaus KM, NBA salė (1 salė)",
-     "url": "https://mkl.lt/league/593/game/5239023?seasonId=132904"
     },
     {
      "date": "2026-12-19",
@@ -8164,22 +8132,6 @@
    ],
    "U13 merginos": [
     {
-     "date": "2026-12-03",
-     "time": "17:00",
-     "home": "Pakruojo SC",
-     "away": "Vilniaus KM I - Kibirkštis",
-     "venue": "Pakruojo \"Atžalyno\" g.",
-     "url": "https://mkl.lt/league/8033/game/5238913?seasonId=132900"
-    },
-    {
-     "date": "2026-12-05",
-     "time": "11:30",
-     "home": "Sostinės KM - payabl.",
-     "away": "Alytaus SC",
-     "venue": "Vilniaus Ž.Augusto p.m.",
-     "url": "https://mkl.lt/league/8033/game/5238906?seasonId=132900"
-    },
-    {
      "date": "2026-12-05",
      "time": "14:00",
      "home": "VKKM I-Neptūnas",
@@ -8194,6 +8146,14 @@
      "away": "Sostinės KM - payabl.",
      "venue": "Kauno KA \"Žalgiris\" (2 salė)",
      "url": "https://mkl.lt/league/8033/game/5238916?seasonId=132900"
+    },
+    {
+     "date": "2026-12-17",
+     "time": "16:00",
+     "home": "Sostinės KM - payabl.",
+     "away": "Alytaus SC",
+     "venue": "\"Aerottoria\" arena",
+     "url": "https://mkl.lt/league/8033/game/5238906?seasonId=132900"
     },
     {
      "date": "2026-12-19",
