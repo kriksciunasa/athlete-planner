@@ -13,60 +13,6 @@
   },
   {
    "cells": [
-    "2026-12-04",
-    "Prienų SC-Pauresta",
-    "19:00 Gruodžio 4 d.",
-    "Molėtų SC-„Sanit“",
-    "Youtube",
-    "Prienų sporto ir laisvalaikio centras Pramonės g. 20, Prienai"
-   ],
-   "links": [
-    "https://www.rkl.lt/komandos/prienu-sc-pauresta/",
-    "https://www.rkl.lt/rungtynes/2906876/",
-    "https://www.rkl.lt/komandos/moletu-sc-sanit/",
-    "https://www.youtube.com/@regionukrepsiniolyga/streams",
-    "https://www.google.com/maps/search/?api=1&query=Pramon%C4%97s%20g.%2020%2C%20Prienai",
-    "https://www.rkl.lt/rungtynes/2906876/"
-   ]
-  },
-  {
-   "cells": [
-    "2026-12-04",
-    "Kaišiadorių „Savingė“",
-    "19:30 Gruodžio 4 d.",
-    "Rokiškio „JVN“",
-    "Youtube",
-    "Kaišiadorių Algirdo Brazausko gimnazija Gedimino g. 65, Kaišiadorys"
-   ],
-   "links": [
-    "https://www.rkl.lt/komandos/kaisiadoriu-savinge/",
-    "https://www.rkl.lt/rungtynes/2906879/",
-    "https://www.rkl.lt/komandos/rokiskio-jvn/",
-    "https://www.youtube.com/@regionukrepsiniolyga/streams",
-    "https://www.google.com/maps/search/?api=1&query=Gedimino%20g.%2065%2C%20Kai%C5%A1iadorys",
-    "https://www.rkl.lt/rungtynes/2906879/"
-   ]
-  },
-  {
-   "cells": [
-    "2026-12-04",
-    "Utenos „Dauniškio prekyba-Juventus“",
-    "20:00 Gruodžio 4 d.",
-    "LKSK „Gijos klinikos“",
-    "Youtube",
-    "Utenos arena K. Donelaičio g. 38, Utena"
-   ],
-   "links": [
-    "https://www.rkl.lt/komandos/utenos-dauniskio-prekyba-juventus/",
-    "https://www.rkl.lt/rungtynes/2906873/",
-    "https://www.rkl.lt/komandos/lksk-gijos-klinikos/",
-    "https://www.youtube.com/@regionukrepsiniolyga/streams",
-    "https://www.google.com/maps/search/?api=1&query=K.%20Donelai%C4%8Dio%20g.%2038%2C%20Utena",
-    "https://www.rkl.lt/rungtynes/2906873/"
-   ]
-  },
-  {
-   "cells": [
     "2026-12-05",
     "Vilniaus KM",
     "15:00 Gruodžio 5 d.",
@@ -351,6 +297,60 @@
     "https://www.youtube.com/@regionukrepsiniolyga/streams",
     "https://www.google.com/maps/search/?api=1&query=Vasario%2016-osios%20g.%201A%2C%20Jonava",
     "https://www.rkl.lt/rungtynes/2906904/"
+   ]
+  },
+  {
+   "cells": [
+    "2027-01-09",
+    "Švenčionėlių „Rida“",
+    "14:00 Sausio 9 d.",
+    "Rokiškio „JVN“",
+    "Youtube",
+    "Švenčionėlių Karaliaus Mindaugo gimnazija Mokyklos g. 24, Švenčionėliai"
+   ],
+   "links": [
+    "https://www.rkl.lt/komandos/svencioneliu-rida/",
+    "https://www.rkl.lt/rungtynes/2906906/",
+    "https://www.rkl.lt/komandos/rokiskio-jvn/",
+    "https://www.youtube.com/@regionukrepsiniolyga/streams",
+    "https://www.google.com/maps/search/?api=1&query=Mokyklos%20g.%2024%2C%20%C5%A0ven%C4%8Dion%C4%97liai",
+    "https://www.rkl.lt/rungtynes/2906906/"
+   ]
+  },
+  {
+   "cells": [
+    "2027-01-15",
+    "LKSK „Gijos klinikos“",
+    "19:00 Sausio 15 d.",
+    "Jonavos SC",
+    "Youtube",
+    "Kauno krepšinio akademija „Žalgiris“ Pašilės g. 41, Kaunas"
+   ],
+   "links": [
+    "https://www.rkl.lt/komandos/lksk-gijos-klinikos/",
+    "https://www.rkl.lt/rungtynes/2906909/",
+    "https://www.rkl.lt/komandos/jonavos-sc/",
+    "https://www.youtube.com/@regionukrepsiniolyga/streams",
+    "https://www.google.com/maps/search/?api=1&query=Pa%C5%A1il%C4%97s%20g.%2041%2C%20Kaunas",
+    "https://www.rkl.lt/rungtynes/2906909/"
+   ]
+  },
+  {
+   "cells": [
+    "2027-01-15",
+    "Kaišiadorių „Savingė“",
+    "19:30 Sausio 15 d.",
+    "Utenos „Dauniškio prekyba-Juventus“",
+    "Youtube",
+    "Kaišiadorių Algirdo Brazausko gimnazija Gedimino g. 65, Kaišiadorys"
+   ],
+   "links": [
+    "https://www.rkl.lt/komandos/kaisiadoriu-savinge/",
+    "https://www.rkl.lt/rungtynes/2906910/",
+    "https://www.rkl.lt/komandos/utenos-dauniskio-prekyba-juventus/",
+    "https://www.youtube.com/@regionukrepsiniolyga/streams",
+    "https://www.google.com/maps/search/?api=1&query=Gedimino%20g.%2065%2C%20Kai%C5%A1iadorys",
+    "https://www.rkl.lt/rungtynes/2906910/"
    ]
   }
  ]
