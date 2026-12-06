@@ -13,42 +13,6 @@
   },
   {
    "cells": [
-    "2026-12-05",
-    "Vilniaus KM",
-    "15:00 Gruodžio 5 d.",
-    "TransINVEST 2 – VRSC",
-    "Youtube",
-    "NBA arena Žemynos g. 14, Vilnius"
-   ],
-   "links": [
-    "https://www.rkl.lt/komandos/vilniaus-km/",
-    "https://www.rkl.lt/rungtynes/2906885/",
-    "https://www.rkl.lt/komandos/transinvest-2-vrsc/",
-    "https://www.youtube.com/@regionukrepsiniolyga/streams",
-    "https://www.google.com/maps/search/?api=1&query=%C5%BDemynos%20g.%2014%2C%20Vilnius",
-    "https://www.rkl.lt/rungtynes/2906885/"
-   ]
-  },
-  {
-   "cells": [
-    "2026-12-05",
-    "Švenčionėlių „Rida“",
-    "17:00 Gruodžio 5 d.",
-    "Jonavos SC",
-    "Youtube",
-    "Ignalinos sporto ir pramogų centro sporto salė Vasario 16-osios g. 35, Ignalina"
-   ],
-   "links": [
-    "https://www.rkl.lt/komandos/svencioneliu-rida/",
-    "https://www.rkl.lt/rungtynes/2906882/",
-    "https://www.rkl.lt/komandos/jonavos-sc/",
-    "https://www.youtube.com/@regionukrepsiniolyga/streams",
-    "https://www.google.com/maps/search/?api=1&query=Vasario%2016-osios%20g.%2035%2C%20Ignalina",
-    "https://www.rkl.lt/rungtynes/2906882/"
-   ]
-  },
-  {
-   "cells": [
     "2026-12-11",
     "Rokiškio „JVN“",
     "19:00 Gruodžio 11 d.",
@@ -351,6 +315,42 @@
     "https://www.youtube.com/@regionukrepsiniolyga/streams",
     "https://www.google.com/maps/search/?api=1&query=Gedimino%20g.%2065%2C%20Kai%C5%A1iadorys",
     "https://www.rkl.lt/rungtynes/2906910/"
+   ]
+  },
+  {
+   "cells": [
+    "2027-01-16",
+    "TransINVEST 2 – VRSC",
+    "14:00 Sausio 16 d.",
+    "Molėtų SC-„Sanit“",
+    "Youtube",
+    "Skaidiškių sporto kompleksas Šv. Faustinos g. 1C, Skaidiškės, Vilniaus raj."
+   ],
+   "links": [
+    "https://www.rkl.lt/komandos/transinvest-2-vrsc/",
+    "https://www.rkl.lt/rungtynes/2906916/",
+    "https://www.rkl.lt/komandos/moletu-sc-sanit/",
+    "https://www.youtube.com/@regionukrepsiniolyga/streams",
+    "https://www.google.com/maps/search/?api=1&query=%C5%A0v.%20Faustinos%20g.%201C%2C%20Skaidi%C5%A1k%C4%97s%2C%20Vilniaus%20raj.",
+    "https://www.rkl.lt/rungtynes/2906916/"
+   ]
+  },
+  {
+   "cells": [
+    "2027-01-16",
+    "Rokiškio „JVN“",
+    "14:00 Sausio 16 d.",
+    "Vilniaus KM",
+    "Youtube",
+    "Rokiškio arena Taikos g. 21A, Rokiškis"
+   ],
+   "links": [
+    "https://www.rkl.lt/komandos/rokiskio-jvn/",
+    "https://www.rkl.lt/rungtynes/2906914/",
+    "https://www.rkl.lt/komandos/vilniaus-km/",
+    "https://www.youtube.com/@regionukrepsiniolyga/streams",
+    "https://www.google.com/maps/search/?api=1&query=Taikos%20g.%2021A%2C%20Roki%C5%A1kis",
+    "https://www.rkl.lt/rungtynes/2906914/"
    ]
   }
  ]

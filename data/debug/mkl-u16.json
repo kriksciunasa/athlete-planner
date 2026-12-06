@@ -2,54 +2,6 @@
  "rows": [
   {
    "cells": [
-    "2026-12-05 13:00",
-    "043",
-    "KA \"Žalgiris\" I - American Pizza",
-    "",
-    "Šiaulių KA „Saulė“ I - ŠSG",
-    "Kauno KA \"Žalgiris\" (1 salė)"
-   ],
-   "links": [
-    "https://mkl.lt/league/613/game/5238119?seasonId=132905",
-    "https://mkl.lt/league/613/team/432008/?seasonId=132905",
-    "https://mkl.lt/league/613/game/5238119?seasonId=132905",
-    "https://mkl.lt/league/613/team/431996/?seasonId=132905"
-   ]
-  },
-  {
-   "cells": [
-    "2026-12-05 14:30",
-    "044",
-    "Sostinės KM I - Gealan",
-    "",
-    "Tornado KM I",
-    "Vilnius TECH SC"
-   ],
-   "links": [
-    "https://mkl.lt/league/613/game/5238107?seasonId=132905",
-    "https://mkl.lt/league/613/team/432125/?seasonId=132905",
-    "https://mkl.lt/league/613/game/5238107?seasonId=132905",
-    "https://mkl.lt/league/613/team/432022/?seasonId=132905"
-   ]
-  },
-  {
-   "cells": [
-    "2026-12-05 15:30",
-    "042",
-    "NKA I - Festo Lietuva",
-    "",
-    "Panevėžio SC/RSSG",
-    "Kauno \"Žaliakalnio\" progimnazja"
-   ],
-   "links": [
-    "https://mkl.lt/league/613/game/5238104?seasonId=132905",
-    "https://mkl.lt/league/613/team/432141/?seasonId=132905",
-    "https://mkl.lt/league/613/game/5238104?seasonId=132905",
-    "https://mkl.lt/league/613/team/431992/?seasonId=132905"
-   ]
-  },
-  {
-   "cells": [
     "2026-12-08 17:30",
     "050",
     "Šiaulių KA „Saulė“ I - ŠSG",
@@ -318,6 +270,54 @@
     "https://mkl.lt/league/613/team/431976/?seasonId=132905",
     "https://mkl.lt/league/613/game/5238140?seasonId=132905",
     "https://mkl.lt/league/613/team/432061/?seasonId=132905"
+   ]
+  },
+  {
+   "cells": [
+    "2027-01-08 16:30",
+    "062",
+    "VKKM II-Neptūnas",
+    "",
+    "Tornado KM I",
+    "V.Knašiaus KM"
+   ],
+   "links": [
+    "https://mkl.lt/league/613/game/5238134?seasonId=132905",
+    "https://mkl.lt/league/613/team/432025/?seasonId=132905",
+    "https://mkl.lt/league/613/game/5238134?seasonId=132905",
+    "https://mkl.lt/league/613/team/432022/?seasonId=132905"
+   ]
+  },
+  {
+   "cells": [
+    "2027-01-08 17:30",
+    "066",
+    "Panevėžio SC/RSSG",
+    "",
+    "KA \"Žalgiris\" I - American Pizza",
+    "Panevėžio R.Sargūno SG"
+   ],
+   "links": [
+    "https://mkl.lt/league/613/game/5238142?seasonId=132905",
+    "https://mkl.lt/league/613/team/431992/?seasonId=132905",
+    "https://mkl.lt/league/613/game/5238142?seasonId=132905",
+    "https://mkl.lt/league/613/team/432008/?seasonId=132905"
+   ]
+  },
+  {
+   "cells": [
+    "2027-01-09 15:30",
+    "064",
+    "NKA I - Festo Lietuva",
+    "",
+    "Sostinės KM I - Gealan",
+    "Kauno \"Žaliakalnio\" progimnazja"
+   ],
+   "links": [
+    "https://mkl.lt/league/613/game/5238138?seasonId=132905",
+    "https://mkl.lt/league/613/team/432141/?seasonId=132905",
+    "https://mkl.lt/league/613/game/5238138?seasonId=132905",
+    "https://mkl.lt/league/613/team/432125/?seasonId=132905"
    ]
   }
  ]
