@@ -2,22 +2,6 @@
  "rows": [
   {
    "cells": [
-    "2026-12-10 17:00",
-    "054",
-    "Ukmergės SC - Jusema",
-    "",
-    "Panevėžio SC/RSSG",
-    "Ukmergės \"Užupio\" p. m."
-   ],
-   "links": [
-    "https://mkl.lt/league/613/game/5238111?seasonId=132905",
-    "https://mkl.lt/league/613/team/431976/?seasonId=132905",
-    "https://mkl.lt/league/613/game/5238111?seasonId=132905",
-    "https://mkl.lt/league/613/team/431992/?seasonId=132905"
-   ]
-  },
-  {
-   "cells": [
     "2026-12-12 11:00",
     "051",
     "Tornado KM I",
@@ -318,6 +302,22 @@
     "https://mkl.lt/league/613/team/432024/?seasonId=132905",
     "https://mkl.lt/league/613/game/5238146?seasonId=132905",
     "https://mkl.lt/league/613/team/432025/?seasonId=132905"
+   ]
+  },
+  {
+   "cells": [
+    "2027-01-14 17:00",
+    "071",
+    "Ukmergės SC - Jusema",
+    "",
+    "Sostinės KM I - Gealan",
+    "Ukmergės \"Užupio\" p. m."
+   ],
+   "links": [
+    "https://mkl.lt/league/613/game/5238131?seasonId=132905",
+    "https://mkl.lt/league/613/team/431976/?seasonId=132905",
+    "https://mkl.lt/league/613/game/5238131?seasonId=132905",
+    "https://mkl.lt/league/613/team/432125/?seasonId=132905"
    ]
   }
  ]

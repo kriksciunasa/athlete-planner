@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:02:55.495Z",
+ "updated": "2026-12-11T04:01:02.260Z",
  "leagues": {
   "RKL": {
    "A divizionas": [
@@ -110,14 +110,6 @@
     {
      "date": "2026-12-12",
      "time": "15:00",
-     "home": "LCC Tarptautinis Universitetas",
-     "away": "Šilalės „Lūšis“",
-     "venue": "Michealsen Centras Kretingos g. 36, Klaipėda",
-     "url": "https://www.rkl.lt/rungtynes/2913733/"
-    },
-    {
-     "date": "2026-12-12",
-     "time": "15:00",
      "home": "Prienų „Tikodenta“",
      "away": "Vytauto Didžiojo universitetas",
      "venue": "Prienų sporto ir laisvalaikio centras Pramonės g. 20, Prienai",
@@ -130,6 +122,14 @@
      "away": "Vilniaus „Rytas-MRU“",
      "venue": "Karpynės sporto arena Karpynės g. 2, Gabšių k., Raseinių raj.",
      "url": "https://www.rkl.lt/rungtynes/2913741/"
+    },
+    {
+     "date": "2026-12-12",
+     "time": "15:00",
+     "home": "LCC Tarptautinis Universitetas",
+     "away": "Šilalės „Lūšis“",
+     "venue": "Michealsen Centras Kretingos g. 36, Klaipėda",
+     "url": "https://www.rkl.lt/rungtynes/2913733/"
     },
     {
      "date": "2026-12-13",
@@ -192,7 +192,7 @@
      "time": "20:00",
      "home": "Akmenės raj. sporto centras",
      "away": "Druskininkų „Akvilė“",
-     "venue": "",
+     "venue": "Viekšnių gimnazija J. Basanaviciaus g. 1, Vieksniai, Mazeikiu rajonas",
      "url": "https://www.rkl.lt/rungtynes/2913738/"
     },
     {
@@ -1574,14 +1574,6 @@
      "url": "https://www.rkl.lt/rungtynes/2906897/"
     },
     {
-     "date": "2026-12-18",
-     "time": "20:00",
-     "home": "Utenos „Dauniškio prekyba-Juventus“",
-     "away": "TransINVEST 2 – VRSC",
-     "venue": "Utenos arena K. Donelaičio g. 38, Utena",
-     "url": "https://www.rkl.lt/rungtynes/2906898/"
-    },
-    {
      "date": "2026-12-19",
      "time": "14:00",
      "home": "Švenčionėlių „Rida“",
@@ -1956,6 +1948,14 @@
      "away": "Utenos „Dauniškio prekyba-Juventus“",
      "venue": "Skaidiškių sporto kompleksas Šv. Faustinos g. 1C, Skaidiškės, Vilniaus raj.",
      "url": "https://www.rkl.lt/rungtynes/2906945/"
+    },
+    {
+     "date": "2027-03-07",
+     "time": "20:00",
+     "home": "Utenos „Dauniškio prekyba-Juventus“",
+     "away": "TransINVEST 2 – VRSC",
+     "venue": "Utenos arena K. Donelaičio g. 38, Utena",
+     "url": "https://www.rkl.lt/rungtynes/2906898/"
     }
    ],
    "B divizionas, B grupė": [
@@ -2401,14 +2401,6 @@
     }
    ],
    "B divizionas, C grupė": [
-    {
-     "date": "2026-12-10",
-     "time": "19:30",
-     "home": "Šiaulių KA „Saulė-ŠSG“",
-     "away": "KK Kelmė",
-     "venue": "Krepšinio akademija „Saulė“ Pramonės g. 13, Šiauliai",
-     "url": "https://www.rkl.lt/rungtynes/2907096/"
-    },
     {
      "date": "2026-12-11",
      "time": "19:00",
@@ -4317,14 +4309,6 @@
    ],
    "U16 vaikinai": [
     {
-     "date": "2026-12-10",
-     "time": "17:00",
-     "home": "Ukmergės SC - Jusema",
-     "away": "Panevėžio SC/RSSG",
-     "venue": "Ukmergės \"Užupio\" p. m.",
-     "url": "https://mkl.lt/league/613/game/5238111?seasonId=132905"
-    },
-    {
      "date": "2026-12-12",
      "time": "11:00",
      "home": "Tornado KM I",
@@ -4991,38 +4975,6 @@
    ],
    "U15 vaikinai": [
     {
-     "date": "2026-12-10",
-     "time": "16:30",
-     "home": "Sostinės KM II - 360 arena",
-     "away": "Sostinės KM I - M.A.M.A.",
-     "venue": "Savanorių sporto arena (1 salė)",
-     "url": "https://mkl.lt/league/623/game/5237780?seasonId=132903"
-    },
-    {
-     "date": "2026-12-10",
-     "time": "18:00",
-     "home": "Sostinės KM III",
-     "away": "Kauno KA Snaiperis I",
-     "venue": "Savanorių sporto arena (2 salė)",
-     "url": "https://mkl.lt/league/623/game/5237762?seasonId=132903"
-    },
-    {
-     "date": "2026-12-10",
-     "time": "18:30",
-     "home": "Tornado KM I",
-     "away": "Nacionalinė KA I - Agave",
-     "venue": "Kauno energijos sp.s.",
-     "url": "https://mkl.lt/league/623/game/5237763?seasonId=132903"
-    },
-    {
-     "date": "2026-12-10",
-     "time": "19:00",
-     "home": "KA \"Žalgiris\" I - Labas GAS",
-     "away": "VKKM I-Neptūnas",
-     "venue": "Kauno KA \"Žalgiris\"",
-     "url": "https://mkl.lt/league/623/game/5237778?seasonId=132903"
-    },
-    {
      "date": "2026-12-12",
      "time": "15:00",
      "home": "Sostinės KM III",
@@ -5085,6 +5037,14 @@
      "away": "Kauno KA Snaiperis I",
      "venue": "Vilniaus KM, NBA salė (1 salė)",
      "url": "https://mkl.lt/league/623/game/5237779?seasonId=132903"
+    },
+    {
+     "date": "2026-12-21",
+     "time": "19:05",
+     "home": "Sostinės KM III",
+     "away": "Kauno KA Snaiperis I",
+     "venue": "Vilniaus Gabijos progimn.",
+     "url": "https://mkl.lt/league/623/game/5237762?seasonId=132903"
     },
     {
      "date": "2026-12-22",
@@ -5688,14 +5648,6 @@
     }
    ],
    "U14 vaikinai": [
-    {
-     "date": "2026-12-10",
-     "time": "16:15",
-     "home": "Vilniaus KM I",
-     "away": "KA „Žalgiris“ I - Nordclinic",
-     "venue": "Vilniaus KM, NBA salė (1 salė)",
-     "url": "https://mkl.lt/league/633/game/5237648?seasonId=132902"
-    },
     {
      "date": "2026-12-11",
      "time": "16:30",
@@ -6347,14 +6299,6 @@
    ],
    "U13 vaikinai": [
     {
-     "date": "2026-12-10",
-     "time": "17:30",
-     "home": "Nacionalinė KA I - Gym+",
-     "away": "Klaipėdos KM I - UAB Autopoliklinika",
-     "venue": "Lietuvos policijos mokykla",
-     "url": "https://mkl.lt/league/643/game/5237071?seasonId=132899"
-    },
-    {
      "date": "2026-12-12",
      "time": "12:00",
      "home": "VKKM I-Neptūnas",
@@ -6667,6 +6611,14 @@
      "url": "https://mkl.lt/league/643/game/5237103?seasonId=132899"
     },
     {
+     "date": "2027-02-17",
+     "time": "12:00",
+     "home": "KA „Žalgiris“ I - Poka Group",
+     "away": "Šiaulių KA „Saulė“ I",
+     "venue": "Kauno KA \"Žalgiris\" (1 salė)",
+     "url": "https://mkl.lt/league/643/game/5237092?seasonId=132899"
+    },
+    {
      "date": "2027-02-27",
      "time": "11:30",
      "home": "Nacionalinė KA I - Gym+",
@@ -6689,14 +6641,6 @@
      "away": "Sostinės KM II - Pineca",
      "venue": "Klaipėdos Universitetas",
      "url": "https://mkl.lt/league/643/game/5237095?seasonId=132899"
-    },
-    {
-     "date": "2027-02-28",
-     "time": "13:00",
-     "home": "KA „Žalgiris“ I - Poka Group",
-     "away": "Šiaulių KA „Saulė“ I",
-     "venue": "Kauno KA \"Žalgiris\" (1 salė)",
-     "url": "https://mkl.lt/league/643/game/5237092?seasonId=132899"
     },
     {
      "date": "2027-02-28",
