@@ -2,38 +2,6 @@
  "rows": [
   {
    "cells": [
-    "2026-12-12 11:00",
-    "051",
-    "Tornado KM I",
-    "",
-    "Sostinės KM II - Ledvance",
-    "Kauno energijos sp.s."
-   ],
-   "links": [
-    "https://mkl.lt/league/613/game/5238125?seasonId=132905",
-    "https://mkl.lt/league/613/team/432022/?seasonId=132905",
-    "https://mkl.lt/league/613/game/5238125?seasonId=132905",
-    "https://mkl.lt/league/613/team/432127/?seasonId=132905"
-   ]
-  },
-  {
-   "cells": [
-    "2026-12-12 15:30",
-    "053",
-    "NKA I - Festo Lietuva",
-    "",
-    "KA \"Žalgiris\" I - American Pizza",
-    "Kauno \"Žaliakalnio\" progimnazja"
-   ],
-   "links": [
-    "https://mkl.lt/league/613/game/5238108?seasonId=132905",
-    "https://mkl.lt/league/613/team/432141/?seasonId=132905",
-    "https://mkl.lt/league/613/game/5238108?seasonId=132905",
-    "https://mkl.lt/league/613/team/432008/?seasonId=132905"
-   ]
-  },
-  {
-   "cells": [
     "2026-12-15 16:30",
     "057",
     "Sostinės KM I - Gealan",
@@ -318,6 +286,38 @@
     "https://mkl.lt/league/613/team/431976/?seasonId=132905",
     "https://mkl.lt/league/613/game/5238131?seasonId=132905",
     "https://mkl.lt/league/613/team/432125/?seasonId=132905"
+   ]
+  },
+  {
+   "cells": [
+    "2027-01-15 17:30",
+    "068",
+    "Panevėžio SC/RSSG",
+    "",
+    "Tornado KM I",
+    "Panevėžio R.Sargūno SG"
+   ],
+   "links": [
+    "https://mkl.lt/league/613/game/5238144?seasonId=132905",
+    "https://mkl.lt/league/613/team/431992/?seasonId=132905",
+    "https://mkl.lt/league/613/game/5238144?seasonId=132905",
+    "https://mkl.lt/league/613/team/432022/?seasonId=132905"
+   ]
+  },
+  {
+   "cells": [
+    "2027-01-16 13:00",
+    "072",
+    "KA \"Žalgiris\" I - American Pizza",
+    "",
+    "Vilniaus KM I",
+    "Kauno KA \"Žalgiris\" (1 salė)"
+   ],
+   "links": [
+    "https://mkl.lt/league/613/game/5238133?seasonId=132905",
+    "https://mkl.lt/league/613/team/432008/?seasonId=132905",
+    "https://mkl.lt/league/613/game/5238133?seasonId=132905",
+    "https://mkl.lt/league/613/team/432061/?seasonId=132905"
    ]
   }
  ]
