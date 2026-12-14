@@ -1,16 +1,8 @@
 {
- "updated": "2026-12-13T04:03:09.950Z",
+ "updated": "2026-12-14T04:02:53.748Z",
  "leagues": {
   "RKL": {
    "A divizionas": [
-    {
-     "date": "2026-12-13",
-     "time": "15:10",
-     "home": "Akmenės raj. sporto centras",
-     "away": "Kazlų Rūdos SC „Ataka-Danilus“",
-     "venue": "",
-     "url": "https://www.rkl.lt/rungtynes/2913729/"
-    },
     {
      "date": "2026-12-18",
      "time": "18:00",
@@ -18,6 +10,14 @@
      "away": "LCC Tarptautinis Universitetas",
      "venue": "Skaidiškių sporto kompleksas Šv. Faustinos g. 1C, Skaidiškės, Vilniaus raj.",
      "url": "https://www.rkl.lt/rungtynes/2913734/"
+    },
+    {
+     "date": "2026-12-18",
+     "time": "18:00",
+     "home": "Joniškio „Delikatesas“",
+     "away": "Raseinių „Raseiniai“",
+     "venue": "Joniškio „Saulės“ pagrindinė mokykla Livonijos g. 6, Joniškis",
+     "url": "https://www.rkl.lt/rungtynes/2913743/"
     },
     {
      "date": "2026-12-18",
@@ -50,14 +50,6 @@
      "away": "Kazlų Rūdos SC „Ataka-Danilus“",
      "venue": "Kupiškio Lauryno Stuokos-Gucevičiaus gimnazija Vytauto g. 21, Kupiškis",
      "url": "https://www.rkl.lt/rungtynes/2913740/"
-    },
-    {
-     "date": "2026-12-18",
-     "time": "19:00",
-     "home": "Joniškio „Delikatesas“",
-     "away": "Raseinių „Raseiniai“",
-     "venue": "Joniškio „Saulės“ pagrindinė mokykla Livonijos g. 6, Joniškis",
-     "url": "https://www.rkl.lt/rungtynes/2913743/"
     },
     {
      "date": "2026-12-18",
@@ -4711,22 +4703,6 @@
    ],
    "U15 vaikinai": [
     {
-     "date": "2026-12-13",
-     "time": "13:00",
-     "home": "Klaipėdos KM I - UNIQA",
-     "away": "Vilniaus KM I-iFuture Investments",
-     "venue": "Klaipėdos Universitetas",
-     "url": "https://mkl.lt/league/623/game/5237767?seasonId=132903"
-    },
-    {
-     "date": "2026-12-13",
-     "time": "17:00",
-     "home": "Kauno KA Snaiperis I",
-     "away": "Panevėžio SC",
-     "venue": "LSU sporto salė",
-     "url": "https://mkl.lt/league/623/game/5237769?seasonId=132903"
-    },
-    {
      "date": "2026-12-15",
      "time": "17:30",
      "home": "Panevėžio SC",
@@ -5376,14 +5352,6 @@
     }
    ],
    "U14 vaikinai": [
-    {
-     "date": "2026-12-13",
-     "time": "11:00",
-     "home": "Nacionalinė KA I",
-     "away": "Panevėžio SC - ADORMA",
-     "venue": "LSU sporto salė",
-     "url": "https://mkl.lt/league/633/game/5237635?seasonId=132902"
-    },
     {
      "date": "2026-12-15",
      "time": "17:30",
@@ -6597,14 +6565,6 @@
    ],
    "U12 vaikinai": [],
    "U18 merginos": [
-    {
-     "date": "2026-12-13",
-     "time": "12:00",
-     "home": "Vilniaus KM I - Kibirkštis",
-     "away": "Panevėžio SC/RSSG I",
-     "venue": "Vilniaus KM",
-     "url": "https://mkl.lt/league/563/game/5239145?seasonId=132907"
-    },
     {
      "date": "2026-12-20",
      "time": "13:00",
