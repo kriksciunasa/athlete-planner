@@ -2,38 +2,6 @@
  "rows": [
   {
    "cells": [
-    "2026-12-16 15:00",
-    "052",
-    "Kretingos SM I",
-    "",
-    "VKKM II-Neptūnas",
-    "Kretingos SC"
-   ],
-   "links": [
-    "https://mkl.lt/league/613/game/5238128?seasonId=132905",
-    "https://mkl.lt/league/613/team/432001/?seasonId=132905",
-    "https://mkl.lt/league/613/game/5238128?seasonId=132905",
-    "https://mkl.lt/league/613/team/432025/?seasonId=132905"
-   ]
-  },
-  {
-   "cells": [
-    "2026-12-16 15:30",
-    "059",
-    "KA \"Žalgiris\" I - American Pizza",
-    "",
-    "Ukmergės SC - Jusema",
-    "Kauno KA \"Žalgiris\" (1 salė)"
-   ],
-   "links": [
-    "https://mkl.lt/league/613/game/5238126?seasonId=132905",
-    "https://mkl.lt/league/613/team/432008/?seasonId=132905",
-    "https://mkl.lt/league/613/game/5238126?seasonId=132905",
-    "https://mkl.lt/league/613/team/431976/?seasonId=132905"
-   ]
-  },
-  {
-   "cells": [
     "2026-12-18 17:30",
     "060",
     "Panevėžio SC/RSSG",
@@ -194,22 +162,6 @@
   },
   {
    "cells": [
-    "2027-01-09 11:00",
-    "066",
-    "Panevėžio SC/RSSG",
-    "",
-    "KA \"Žalgiris\" I - American Pizza",
-    "Panevėžio R.Sargūno SG"
-   ],
-   "links": [
-    "https://mkl.lt/league/613/game/5238142?seasonId=132905",
-    "https://mkl.lt/league/613/team/431992/?seasonId=132905",
-    "https://mkl.lt/league/613/game/5238142?seasonId=132905",
-    "https://mkl.lt/league/613/team/432008/?seasonId=132905"
-   ]
-  },
-  {
-   "cells": [
     "2027-01-09 15:30",
     "064",
     "NKA I - Festo Lietuva",
@@ -238,6 +190,22 @@
     "https://mkl.lt/league/613/team/431996/?seasonId=132905",
     "https://mkl.lt/league/613/game/5238148?seasonId=132905",
     "https://mkl.lt/league/613/team/432001/?seasonId=132905"
+   ]
+  },
+  {
+   "cells": [
+    "2027-01-12 19:30",
+    "066",
+    "Panevėžio SC/RSSG",
+    "",
+    "KA \"Žalgiris\" I - American Pizza",
+    "Panevėžio R.Sargūno SG"
+   ],
+   "links": [
+    "https://mkl.lt/league/613/game/5238142?seasonId=132905",
+    "https://mkl.lt/league/613/team/431992/?seasonId=132905",
+    "https://mkl.lt/league/613/game/5238142?seasonId=132905",
+    "https://mkl.lt/league/613/team/432008/?seasonId=132905"
    ]
   },
   {
@@ -318,6 +286,38 @@
     "https://mkl.lt/league/613/team/432141/?seasonId=132905",
     "https://mkl.lt/league/613/game/5238150?seasonId=132905",
     "https://mkl.lt/league/613/team/432127/?seasonId=132905"
+   ]
+  },
+  {
+   "cells": [
+    "2027-01-22 16:30",
+    "073",
+    "VKKM II-Neptūnas",
+    "",
+    "Šiaulių KA „Saulė“ I - ŠSG",
+    "V.Knašiaus KM"
+   ],
+   "links": [
+    "https://mkl.lt/league/613/game/5238137?seasonId=132905",
+    "https://mkl.lt/league/613/team/432025/?seasonId=132905",
+    "https://mkl.lt/league/613/game/5238137?seasonId=132905",
+    "https://mkl.lt/league/613/team/431996/?seasonId=132905"
+   ]
+  },
+  {
+   "cells": [
+    "2027-01-23 11:00",
+    "074",
+    "Tornado KM I",
+    "",
+    "VKKM I-Neptūnas",
+    "Kauno energijos sp.s."
+   ],
+   "links": [
+    "https://mkl.lt/league/613/game/5238135?seasonId=132905",
+    "https://mkl.lt/league/613/team/432022/?seasonId=132905",
+    "https://mkl.lt/league/613/game/5238135?seasonId=132905",
+    "https://mkl.lt/league/613/team/432024/?seasonId=132905"
    ]
   }
  ]
