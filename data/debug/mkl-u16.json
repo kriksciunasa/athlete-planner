@@ -2,38 +2,6 @@
  "rows": [
   {
    "cells": [
-    "2026-12-18 17:30",
-    "060",
-    "Panevėžio SC/RSSG",
-    "",
-    "VKKM II-Neptūnas",
-    "Panevėžio R.Sargūno SG"
-   ],
-   "links": [
-    "https://mkl.lt/league/613/game/5238129?seasonId=132905",
-    "https://mkl.lt/league/613/team/431992/?seasonId=132905",
-    "https://mkl.lt/league/613/game/5238129?seasonId=132905",
-    "https://mkl.lt/league/613/team/432025/?seasonId=132905"
-   ]
-  },
-  {
-   "cells": [
-    "2026-12-18 18:15",
-    "058",
-    "Vilniaus KM I",
-    "",
-    "NKA I - Festo Lietuva",
-    "Vilniaus KM"
-   ],
-   "links": [
-    "https://mkl.lt/league/613/game/5238123?seasonId=132905",
-    "https://mkl.lt/league/613/team/432061/?seasonId=132905",
-    "https://mkl.lt/league/613/game/5238123?seasonId=132905",
-    "https://mkl.lt/league/613/team/432141/?seasonId=132905"
-   ]
-  },
-  {
-   "cells": [
     "2026-12-19 12:00",
     "027",
     "Šiaulių KA „Saulė“ I - ŠSG",
@@ -318,6 +286,38 @@
     "https://mkl.lt/league/613/team/432022/?seasonId=132905",
     "https://mkl.lt/league/613/game/5238135?seasonId=132905",
     "https://mkl.lt/league/613/team/432024/?seasonId=132905"
+   ]
+  },
+  {
+   "cells": [
+    "2027-01-23 11:00",
+    "078",
+    "Vilniaus KM I",
+    "",
+    "Panevėžio SC/RSSG",
+    "Vilniaus KM"
+   ],
+   "links": [
+    "https://mkl.lt/league/613/game/5238145?seasonId=132905",
+    "https://mkl.lt/league/613/team/432061/?seasonId=132905",
+    "https://mkl.lt/league/613/game/5238145?seasonId=132905",
+    "https://mkl.lt/league/613/team/431992/?seasonId=132905"
+   ]
+  },
+  {
+   "cells": [
+    "2027-01-23 14:30",
+    "077",
+    "Sostinės KM I - Gealan",
+    "",
+    "KA \"Žalgiris\" I - American Pizza",
+    "Vilnius TECH SC"
+   ],
+   "links": [
+    "https://mkl.lt/league/613/game/5238143?seasonId=132905",
+    "https://mkl.lt/league/613/team/432125/?seasonId=132905",
+    "https://mkl.lt/league/613/game/5238143?seasonId=132905",
+    "https://mkl.lt/league/613/team/432008/?seasonId=132905"
    ]
   }
  ]
