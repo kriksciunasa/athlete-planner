@@ -1,56 +1,8 @@
 {
- "updated": "2026-12-19T08:05:40.435Z",
+ "updated": "2026-12-20T08:23:18.034Z",
  "leagues": {
   "RKL": {
    "A divizionas": [
-    {
-     "date": "2026-12-19",
-     "time": "14:00",
-     "home": "Birštono „Milasta“",
-     "away": "Prienų „Tikodenta“",
-     "venue": "Birštono sporto ir sveikatingumo centras Kęstučio g. 14, Birštonas",
-     "url": "https://www.rkl.lt/rungtynes/2913744/"
-    },
-    {
-     "date": "2026-12-19",
-     "time": "14:00",
-     "home": "KK „Trakai-GEALAN“",
-     "away": "Vytauto Didžiojo universitetas",
-     "venue": "Trakų sporto centras Birutės g. 44, Trakai",
-     "url": "https://www.rkl.lt/rungtynes/2913748/"
-    },
-    {
-     "date": "2026-12-19",
-     "time": "14:00",
-     "home": "Druskininkų „Akvilė“",
-     "away": "KK „TransINVEST-VRSC“",
-     "venue": "Druskininkų sporto centras M.K.Čiurlionio g. 97-2, Druskininkai",
-     "url": "https://www.rkl.lt/rungtynes/2913749/"
-    },
-    {
-     "date": "2026-12-19",
-     "time": "15:00",
-     "home": "Šilalės „Lūšis“",
-     "away": "BC „Širvintos-UHB Group“",
-     "venue": "Šilalės sporto ir laisvalaikio centras Kovo 11-osios g. 15, Šilalė",
-     "url": "https://www.rkl.lt/rungtynes/2913745/"
-    },
-    {
-     "date": "2026-12-19",
-     "time": "15:00",
-     "home": "Raseinių „Raseiniai“",
-     "away": "Akmenės raj. sporto centras",
-     "venue": "Karpynės sporto arena Karpynės g. 2, Gabšių k., Raseinių raj.",
-     "url": "https://www.rkl.lt/rungtynes/2913751/"
-    },
-    {
-     "date": "2026-12-19",
-     "time": "15:00",
-     "home": "Kazlų Rūdos SC „Ataka-Danilus“",
-     "away": "Joniškio „Delikatesas“",
-     "venue": "Kazlų Rūdos sporto centras S. Daukanto g. 18, Kazlų Rūda",
-     "url": "https://www.rkl.lt/rungtynes/2913752/"
-    },
     {
      "date": "2026-12-20",
      "time": "16:40",
@@ -1334,14 +1286,6 @@
    ],
    "B divizionas, A grupė": [
     {
-     "date": "2026-12-19",
-     "time": "15:15",
-     "home": "LKSK „Gijos klinikos“",
-     "away": "Rokiškio „JVN“",
-     "venue": "Kauno krepšinio akademija „Žalgiris“ Pašilės g. 41, Kaunas",
-     "url": "https://www.rkl.lt/rungtynes/2906899/"
-    },
-    {
      "date": "2027-01-08",
      "time": "19:00",
      "home": "Vilniaus KM",
@@ -2387,22 +2331,6 @@
     }
    ],
    "B divizionas, D grupė": [
-    {
-     "date": "2026-12-19",
-     "time": "12:00",
-     "home": "Pajūrio „Jūra“",
-     "away": "Klaipėdos Universitetas-KKM",
-     "venue": "Šilalės sporto ir laisvalaikio centras Kovo 11-osios g. 15, Šilalė",
-     "url": "https://www.rkl.lt/rungtynes/2907175/"
-    },
-    {
-     "date": "2026-12-19",
-     "time": "14:00",
-     "home": "„Domeikava-Ekotroba“",
-     "away": "KA „Žalgiris-Nordclinic“",
-     "venue": "KTU Chemijos rūmų sporto salė Radvilėnų pl. 19, Kaunas",
-     "url": "https://www.rkl.lt/rungtynes/2907174/"
-    },
     {
      "date": "2026-12-22",
      "time": "19:30",
@@ -3828,22 +3756,6 @@
     }
    ],
    "U16 vaikinai": [
-    {
-     "date": "2026-12-19",
-     "time": "12:00",
-     "home": "Šiaulių KA „Saulė“ I - ŠSG",
-     "away": "Panevėžio SC/RSSG",
-     "venue": "KA \"Saulė\" sp.s.",
-     "url": "https://mkl.lt/league/613/game/5238100?seasonId=132905"
-    },
-    {
-     "date": "2026-12-19",
-     "time": "13:00",
-     "home": "Sostinės KM II - Ledvance",
-     "away": "VKKM I-Neptūnas",
-     "venue": "Vilniaus Gabijos progimn.",
-     "url": "https://mkl.lt/league/613/game/5238117?seasonId=132905"
-    },
     {
      "date": "2026-12-22",
      "time": "16:30",
@@ -6803,22 +6715,6 @@
     }
    ],
    "U13 merginos": [
-    {
-     "date": "2026-12-19",
-     "time": "11:00",
-     "home": "Utenos DSC",
-     "away": "Alytaus SC",
-     "venue": "Utenos DSC (Aušros g. 20)",
-     "url": "https://mkl.lt/league/8033/game/5238919?seasonId=132900"
-    },
-    {
-     "date": "2026-12-19",
-     "time": "15:30",
-     "home": "Vilniaus KM I - Kibirkštis",
-     "away": "VKKM I-Neptūnas",
-     "venue": "Vilniaus KM, NBA salė (1 salė)",
-     "url": "https://mkl.lt/league/8033/game/5238925?seasonId=132900"
-    },
     {
      "date": "2027-01-07",
      "time": "17:00",

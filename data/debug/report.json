@@ -1,14 +1,14 @@
 {
  "counts": {
-  "RKL A divizionas": 166,
-  "RKL B divizionas, A grupė": 47,
+  "RKL A divizionas": 160,
+  "RKL B divizionas, A grupė": 46,
   "RKL B divizionas, B grupė": 45,
   "RKL B divizionas, C grupė": 39,
-  "RKL B divizionas, D grupė": 39,
+  "RKL B divizionas, D grupė": 37,
   "MKL U19 vaikinai": 0,
   "MKL U18 vaikinai": 68,
   "MKL U17 vaikinai": 72,
-  "MKL U16 vaikinai": 76,
+  "MKL U16 vaikinai": 74,
   "MKL U15 vaikinai": 78,
   "MKL U14 vaikinai": 73,
   "MKL U13 vaikinai": 71,
@@ -16,7 +16,7 @@
   "MKL U18 merginos": 18,
   "MKL U16 merginos": 36,
   "MKL U14 merginos": 18,
-  "MKL U13 merginos": 26,
+  "MKL U13 merginos": 24,
   "MKL U12 merginos": 0
  },
  "errors": []
