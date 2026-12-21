@@ -1,16 +1,8 @@
 {
- "updated": "2026-12-20T08:23:18.034Z",
+ "updated": "2026-12-21T09:09:32.695Z",
  "leagues": {
   "RKL": {
    "A divizionas": [
-    {
-     "date": "2026-12-20",
-     "time": "16:40",
-     "home": "BC „Biržai“",
-     "away": "KK „Kupiškis“",
-     "venue": "Biržų Vlado Garasto sporto ir sveikatingumo centras J. Basanaviciaus g. 69A, Birzai",
-     "url": "https://www.rkl.lt/rungtynes/2913750/"
-    },
     {
      "date": "2026-12-22",
      "time": "20:15",
@@ -4359,14 +4351,6 @@
      "url": "https://mkl.lt/league/623/game/5237773?seasonId=132903"
     },
     {
-     "date": "2026-12-20",
-     "time": "11:00",
-     "home": "Vilniaus KM I-iFuture Investments",
-     "away": "Kauno KA Snaiperis I",
-     "venue": "Vilniaus KM, NBA salė (1 salė)",
-     "url": "https://mkl.lt/league/623/game/5237779?seasonId=132903"
-    },
-    {
      "date": "2026-12-21",
      "time": "19:05",
      "home": "Sostinės KM III",
@@ -4977,14 +4961,6 @@
    ],
    "U14 vaikinai": [
     {
-     "date": "2026-12-20",
-     "time": "15:45",
-     "home": "Kauno KA Snaiperis I",
-     "away": "Nacionalinė KA I",
-     "venue": "LIK sporto salė",
-     "url": "https://mkl.lt/league/633/game/5237645?seasonId=132902"
-    },
-    {
      "date": "2027-01-05",
      "time": "17:30",
      "home": "Šiaulių KA „Saulė“ I",
@@ -5563,14 +5539,6 @@
    ],
    "U13 vaikinai": [
     {
-     "date": "2026-12-20",
-     "time": "12:30",
-     "home": "Tornado KM I – Fudo",
-     "away": "Šiaulių KA „Saulė“ I",
-     "venue": "Kauno energijos sp.s.",
-     "url": "https://mkl.lt/league/643/game/5237072?seasonId=132899"
-    },
-    {
      "date": "2026-12-21",
      "time": "16:30",
      "home": "Kauno KA Snaiperis I",
@@ -6133,22 +6101,6 @@
    ],
    "U12 vaikinai": [],
    "U18 merginos": [
-    {
-     "date": "2026-12-20",
-     "time": "13:00",
-     "home": "Vilniaus KM I - Kibirkštis",
-     "away": "Šiaulių KA „Saulė“ I ŠSG",
-     "venue": "Vilniaus KM, NBA salė (1 salė)",
-     "url": "https://mkl.lt/league/563/game/5239141?seasonId=132907"
-    },
-    {
-     "date": "2026-12-20",
-     "time": "13:00",
-     "home": "KA \"Sūduva\"",
-     "away": "VKKM I-Neptūnas",
-     "venue": "Marijampolės SC (Gamyklų g.)",
-     "url": "https://mkl.lt/league/563/game/5239147?seasonId=132907"
-    },
     {
      "date": "2027-01-09",
      "time": "13:00",
