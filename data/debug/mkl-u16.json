@@ -2,22 +2,6 @@
  "rows": [
   {
    "cells": [
-    "2026-12-22 16:30",
-    "037",
-    "VKKM II-Neptūnas",
-    "",
-    "Sostinės KM I - Gealan",
-    "V.Knašiaus KM"
-   ],
-   "links": [
-    "https://mkl.lt/league/613/game/5238124?seasonId=132905",
-    "https://mkl.lt/league/613/team/432025/?seasonId=132905",
-    "https://mkl.lt/league/613/game/5238124?seasonId=132905",
-    "https://mkl.lt/league/613/team/432125/?seasonId=132905"
-   ]
-  },
-  {
-   "cells": [
     "2026-12-23 12:00",
     "055",
     "Tornado KM I",
@@ -318,6 +302,22 @@
     "https://mkl.lt/league/613/team/432001/?seasonId=132905",
     "https://mkl.lt/league/613/game/5238139?seasonId=132905",
     "https://mkl.lt/league/613/team/432141/?seasonId=132905"
+   ]
+  },
+  {
+   "cells": [
+    "2027-02-02 16:00",
+    "081",
+    "Ukmergės SC - Jusema",
+    "",
+    "Kretingos SM I",
+    "Ukmergės \"Užupio\" p. m."
+   ],
+   "links": [
+    "https://mkl.lt/league/613/game/5238152?seasonId=132905",
+    "https://mkl.lt/league/613/team/431976/?seasonId=132905",
+    "https://mkl.lt/league/613/game/5238152?seasonId=132905",
+    "https://mkl.lt/league/613/team/432001/?seasonId=132905"
    ]
   }
  ]
