@@ -2,22 +2,6 @@
  "rows": [
   {
    "cells": [
-    "2026-12-23 12:00",
-    "055",
-    "Tornado KM I",
-    "",
-    "Kretingos SM I",
-    "Kauno energijos sp.s."
-   ],
-   "links": [
-    "https://mkl.lt/league/613/game/5238114?seasonId=132905",
-    "https://mkl.lt/league/613/team/432022/?seasonId=132905",
-    "https://mkl.lt/league/613/game/5238114?seasonId=132905",
-    "https://mkl.lt/league/613/team/432001/?seasonId=132905"
-   ]
-  },
-  {
-   "cells": [
     "2027-01-05 17:30",
     "063",
     "Šiaulių KA „Saulė“ I - ŠSG",
@@ -318,6 +302,22 @@
     "https://mkl.lt/league/613/team/431976/?seasonId=132905",
     "https://mkl.lt/league/613/game/5238152?seasonId=132905",
     "https://mkl.lt/league/613/team/432001/?seasonId=132905"
+   ]
+  },
+  {
+   "cells": [
+    "2027-02-02 17:30",
+    "079",
+    "Šiaulių KA „Saulė“ I - ŠSG",
+    "",
+    "Tornado KM I",
+    "KA \"Saulė\" sp.s."
+   ],
+   "links": [
+    "https://mkl.lt/league/613/game/5238147?seasonId=132905",
+    "https://mkl.lt/league/613/team/431996/?seasonId=132905",
+    "https://mkl.lt/league/613/game/5238147?seasonId=132905",
+    "https://mkl.lt/league/613/team/432022/?seasonId=132905"
    ]
   }
  ]
