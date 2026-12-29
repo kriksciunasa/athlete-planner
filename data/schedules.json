@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:58:52.936Z",
+ "updated": "2026-12-29T09:46:09.051Z",
  "leagues": {
   "RKL": {
    "A divizionas": [
@@ -30,22 +30,6 @@
     {
      "date": "2027-01-08",
      "time": "19:00",
-     "home": "Prienų „Tikodenta“",
-     "away": "KK „Trakai-GEALAN“",
-     "venue": "Prienų sporto ir laisvalaikio centras Pramonės g. 20, Prienai",
-     "url": "https://www.rkl.lt/rungtynes/2913757/"
-    },
-    {
-     "date": "2027-01-08",
-     "time": "19:00",
-     "home": "KK „TransINVEST-VRSC“",
-     "away": "Šilalės „Lūšis“",
-     "venue": "Skaidiškių sporto kompleksas Šv. Faustinos g. 1C, Skaidiškės, Vilniaus raj.",
-     "url": "https://www.rkl.lt/rungtynes/2913759/"
-    },
-    {
-     "date": "2027-01-08",
-     "time": "19:00",
      "home": "BC „Sendvaris-Gargždai“",
      "away": "BC „Biržai“",
      "venue": "Klaipėdos r. Sendvario „Saulės” mokykla Agilos g. 12, Trušeliai",
@@ -66,6 +50,22 @@
      "away": "Druskininkų „Akvilė“",
      "venue": "Joniškio „Saulės“ pagrindinė mokykla Livonijos g. 6, Joniškis",
      "url": "https://www.rkl.lt/rungtynes/2913767/"
+    },
+    {
+     "date": "2027-01-08",
+     "time": "19:00",
+     "home": "Prienų „Tikodenta“",
+     "away": "KK „Trakai-GEALAN“",
+     "venue": "Prienų sporto ir laisvalaikio centras Pramonės g. 20, Prienai",
+     "url": "https://www.rkl.lt/rungtynes/2913757/"
+    },
+    {
+     "date": "2027-01-08",
+     "time": "19:00",
+     "home": "KK „TransINVEST-VRSC“",
+     "away": "Šilalės „Lūšis“",
+     "venue": "Skaidiškių sporto kompleksas Šv. Faustinos g. 1C, Skaidiškės, Vilniaus raj.",
+     "url": "https://www.rkl.lt/rungtynes/2913759/"
     },
     {
      "date": "2027-01-08",
@@ -126,18 +126,18 @@
     {
      "date": "2027-01-09",
      "time": "15:00",
-     "home": "Šilalės „Lūšis“",
-     "away": "Akmenės raj. sporto centras",
-     "venue": "Šilalės sporto ir laisvalaikio centras Kovo 11-osios g. 15, Šilalė",
-     "url": "https://www.rkl.lt/rungtynes/2913760/"
-    },
-    {
-     "date": "2027-01-09",
-     "time": "15:00",
      "home": "Kazlų Rūdos SC „Ataka-Danilus“",
      "away": "BC „Sendvaris-Gargždai“",
      "venue": "Kazlų Rūdos sporto centras S. Daukanto g. 18, Kazlų Rūda",
      "url": "https://www.rkl.lt/rungtynes/2913762/"
+    },
+    {
+     "date": "2027-01-09",
+     "time": "15:00",
+     "home": "Šilalės „Lūšis“",
+     "away": "Akmenės raj. sporto centras",
+     "venue": "Šilalės sporto ir laisvalaikio centras Kovo 11-osios g. 15, Šilalė",
+     "url": "https://www.rkl.lt/rungtynes/2913760/"
     },
     {
      "date": "2027-01-09",
@@ -270,6 +270,14 @@
     {
      "date": "2027-01-22",
      "time": "19:00",
+     "home": "LCC Tarptautinis Universitetas",
+     "away": "Vytauto Didžiojo universitetas",
+     "venue": "Michealsen Centras Kretingos g. 36, Klaipėda",
+     "url": "https://www.rkl.lt/rungtynes/2913785/"
+    },
+    {
+     "date": "2027-01-22",
+     "time": "19:00",
      "home": "Raseinių „Raseiniai“",
      "away": "Prienų „Tikodenta“",
      "venue": "Karpynės sporto arena Karpynės g. 2, Gabšių k., Raseinių raj.",
@@ -282,14 +290,6 @@
      "away": "KK „Kupiškis“",
      "venue": "Šilalės sporto ir laisvalaikio centras Kovo 11-osios g. 15, Šilalė",
      "url": "https://www.rkl.lt/rungtynes/2913781/"
-    },
-    {
-     "date": "2027-01-22",
-     "time": "19:00",
-     "home": "LCC Tarptautinis Universitetas",
-     "away": "Vytauto Didžiojo universitetas",
-     "venue": "Michealsen Centras Kretingos g. 36, Klaipėda",
-     "url": "https://www.rkl.lt/rungtynes/2913785/"
     },
     {
      "date": "2027-01-22",
@@ -373,19 +373,19 @@
     },
     {
      "date": "2027-01-23",
-     "time": "15:00",
-     "home": "Prienų „Tikodenta“",
-     "away": "Druskininkų „Akvilė“",
-     "venue": "Prienų sporto ir laisvalaikio centras Pramonės g. 20, Prienai",
-     "url": "https://www.rkl.lt/rungtynes/2913799/"
-    },
-    {
-     "date": "2027-01-23",
      "time": "16:00",
      "home": "Akmenės raj. sporto centras",
      "away": "KK „TransINVEST-VRSC“",
      "venue": "",
      "url": "https://www.rkl.lt/rungtynes/2913789/"
+    },
+    {
+     "date": "2027-01-24",
+     "time": "15:10",
+     "home": "Prienų „Tikodenta“",
+     "away": "Druskininkų „Akvilė“",
+     "venue": "Prienų sporto ir laisvalaikio centras Pramonės g. 20, Prienai",
+     "url": "https://www.rkl.lt/rungtynes/2913799/"
     },
     {
      "date": "2027-01-29",
@@ -452,20 +452,20 @@
      "url": "https://www.rkl.lt/rungtynes/2913800/"
     },
     {
-     "date": "2027-01-30",
-     "time": "15:00",
-     "home": "Šilalės „Lūšis“",
-     "away": "BC „Sendvaris-Gargždai“",
-     "venue": "Šilalės sporto ir laisvalaikio centras Kovo 11-osios g. 15, Šilalė",
-     "url": "https://www.rkl.lt/rungtynes/2913802/"
-    },
-    {
      "date": "2027-01-31",
      "time": "15:00",
      "home": "Kazlų Rūdos SC „Ataka-Danilus“",
      "away": "Kauno „Žalgiris-3“",
      "venue": "Kazlų Rūdos sporto centras S. Daukanto g. 18, Kazlų Rūda",
      "url": "https://www.rkl.lt/rungtynes/2913775/"
+    },
+    {
+     "date": "2027-01-31",
+     "time": "15:50",
+     "home": "Šilalės „Lūšis“",
+     "away": "BC „Sendvaris-Gargždai“",
+     "venue": "Šilalės sporto ir laisvalaikio centras Kovo 11-osios g. 15, Šilalė",
+     "url": "https://www.rkl.lt/rungtynes/2913802/"
     },
     {
      "date": "2027-02-05",
@@ -482,14 +482,6 @@
      "away": "Vilniaus „Rytas-MRU“",
      "venue": "VDU Valdo Adamkaus sporto centras Studentų g. 9A, Akademija, Kauno raj.",
      "url": "https://www.rkl.lt/rungtynes/2913806/"
-    },
-    {
-     "date": "2027-02-05",
-     "time": "19:00",
-     "home": "BC „Biržai“",
-     "away": "Raseinių „Raseiniai“",
-     "venue": "Biržų sporto centras Karaimų g. 5, Biržai",
-     "url": "https://www.rkl.lt/rungtynes/2913808/"
     },
     {
      "date": "2027-02-05",
@@ -612,6 +604,14 @@
      "url": "https://www.rkl.lt/rungtynes/2913830/"
     },
     {
+     "date": "2027-02-07",
+     "time": "16:50",
+     "home": "BC „Biržai“",
+     "away": "Raseinių „Raseiniai“",
+     "venue": "Biržų sporto centras Karaimų g. 5, Biržai",
+     "url": "https://www.rkl.lt/rungtynes/2913808/"
+    },
+    {
      "date": "2027-02-11",
      "time": "19:00",
      "home": "Kauno „Žalgiris-3“",
@@ -646,6 +646,14 @@
     {
      "date": "2027-02-12",
      "time": "19:30",
+     "home": "LCC Tarptautinis Universitetas",
+     "away": "Vilniaus „Rytas-MRU“",
+     "venue": "Michealsen Centras Kretingos g. 36, Klaipėda",
+     "url": "https://www.rkl.lt/rungtynes/2913747/"
+    },
+    {
+     "date": "2027-02-12",
+     "time": "19:30",
      "home": "Druskininkų „Akvilė“",
      "away": "BC „Biržai“",
      "venue": "Druskininkų sporto centras M.K.Čiurlionio g. 97-2, Druskininkai",
@@ -658,14 +666,6 @@
      "away": "Prienų „Tikodenta“",
      "venue": "Širvintų sporto centras Kalnalaukio g. 41, Širvintos",
      "url": "https://www.rkl.lt/rungtynes/2913829/"
-    },
-    {
-     "date": "2027-02-12",
-     "time": "19:30",
-     "home": "LCC Tarptautinis Universitetas",
-     "away": "Vilniaus „Rytas-MRU“",
-     "venue": "Michealsen Centras Kretingos g. 36, Klaipėda",
-     "url": "https://www.rkl.lt/rungtynes/2913747/"
     },
     {
      "date": "2027-02-12",
@@ -1608,18 +1608,18 @@
     {
      "date": "2027-03-06",
      "time": "14:00",
-     "home": "Rokiškio „JVN“",
-     "away": "LKSK „Gijos klinikos“",
-     "venue": "Rokiškio arena Taikos g. 21A, Rokiškis",
-     "url": "https://www.rkl.lt/rungtynes/2906941/"
-    },
-    {
-     "date": "2027-03-06",
-     "time": "14:00",
      "home": "Švenčionėlių „Rida“",
      "away": "Molėtų SC-„Sanit“",
      "venue": "Švenčionėlių Karaliaus Mindaugo gimnazija Mokyklos g. 24, Švenčionėliai",
      "url": "https://www.rkl.lt/rungtynes/2906943/"
+    },
+    {
+     "date": "2027-03-06",
+     "time": "14:00",
+     "home": "Rokiškio „JVN“",
+     "away": "LKSK „Gijos klinikos“",
+     "venue": "Rokiškio arena Taikos g. 21A, Rokiškis",
+     "url": "https://www.rkl.lt/rungtynes/2906941/"
     },
     {
      "date": "2027-03-06",
@@ -1650,18 +1650,18 @@
     {
      "date": "2027-01-08",
      "time": "19:00",
-     "home": "Anykščių „KKSC-Elmis“",
-     "away": "Vilkaviškio „NKA-Perlas GO“",
-     "venue": "Sporto ir laisvalaikio centras „Nykščio namai“ Liudiškių g. 18, Anykščiai",
-     "url": "https://www.rkl.lt/rungtynes/2907002/"
-    },
-    {
-     "date": "2027-01-08",
-     "time": "19:00",
      "home": "Lazdijų „Briedis-Pietų Megrame“",
      "away": "Varėnos „KRS“",
      "venue": "Lazdijų sporto centras Lazdijos g. 5, Lazdijai",
      "url": "https://www.rkl.lt/rungtynes/2907003/"
+    },
+    {
+     "date": "2027-01-08",
+     "time": "19:00",
+     "home": "Anykščių „KKSC-Elmis“",
+     "away": "Vilkaviškio „NKA-Perlas GO“",
+     "venue": "Sporto ir laisvalaikio centras „Nykščio namai“ Liudiškių g. 18, Anykščiai",
+     "url": "https://www.rkl.lt/rungtynes/2907002/"
     },
     {
      "date": "2027-01-08",
@@ -1722,6 +1722,22 @@
     {
      "date": "2027-01-22",
      "time": "19:00",
+     "home": "Baltic Sharks",
+     "away": "Kėdainių sporto centras",
+     "venue": "Radviliškio sporto arena Radvilų g. 6, Radviliškis",
+     "url": "https://www.rkl.lt/rungtynes/2907010/"
+    },
+    {
+     "date": "2027-01-22",
+     "time": "19:00",
+     "home": "Lazdijų „Briedis-Pietų Megrame“",
+     "away": "Kauno raj. „Tornado KM-Tauras“",
+     "venue": "Lazdijų sporto centras Lazdijos g. 5, Lazdijai",
+     "url": "https://www.rkl.lt/rungtynes/2907004/"
+    },
+    {
+     "date": "2027-01-22",
+     "time": "19:00",
      "home": "Ukmergės „SC-Jusema“",
      "away": "Vilkaviškio „NKA-Perlas GO“",
      "venue": "Ukmergės technologijų ir verslo mokykla Kauno g. 108, Ukmergė",
@@ -1738,26 +1754,10 @@
     {
      "date": "2027-01-22",
      "time": "19:00",
-     "home": "Baltic Sharks",
-     "away": "Kėdainių sporto centras",
-     "venue": "Radviliškio sporto arena Radvilų g. 6, Radviliškis",
-     "url": "https://www.rkl.lt/rungtynes/2907010/"
-    },
-    {
-     "date": "2027-01-22",
-     "time": "19:00",
      "home": "Anykščių „KKSC-Elmis“",
      "away": "SKM-Vilniaus „Rytas“",
      "venue": "Sporto ir laisvalaikio centras „Nykščio namai“ Liudiškių g. 18, Anykščiai",
      "url": "https://www.rkl.lt/rungtynes/2907011/"
-    },
-    {
-     "date": "2027-01-22",
-     "time": "19:00",
-     "home": "Lazdijų „Briedis-Pietų Megrame“",
-     "away": "Kauno raj. „Tornado KM-Tauras“",
-     "venue": "Lazdijų sporto centras Lazdijos g. 5, Lazdijai",
-     "url": "https://www.rkl.lt/rungtynes/2907004/"
     },
     {
      "date": "2027-01-29",
@@ -2004,18 +2004,18 @@
     {
      "date": "2027-01-08",
      "time": "19:00",
-     "home": "Šiaulių KA „Saulė-ŠSG“",
-     "away": "Palangos SC",
-     "venue": "Krepšinio akademija „Saulė“ Pramonės g. 13, Šiauliai",
-     "url": "https://www.rkl.lt/rungtynes/2907098/"
-    },
-    {
-     "date": "2027-01-08",
-     "time": "19:00",
      "home": "Lietuvos sporto universitetas",
      "away": "Kauno kolegija",
      "venue": "LSU sporto salė Sporto g. 6, Kaunas",
      "url": "https://www.rkl.lt/rungtynes/2907111/"
+    },
+    {
+     "date": "2027-01-08",
+     "time": "19:00",
+     "home": "Šiaulių KA „Saulė-ŠSG“",
+     "away": "Palangos SC",
+     "venue": "Krepšinio akademija „Saulė“ Pramonės g. 13, Šiauliai",
+     "url": "https://www.rkl.lt/rungtynes/2907098/"
     },
     {
      "date": "2027-01-08",
@@ -2044,18 +2044,18 @@
     {
      "date": "2027-01-15",
      "time": "19:00",
-     "home": "KK Kelmė",
-     "away": "Šiaulių KA „Saulė-ŠSG“",
-     "venue": "Kelmės sporto centras Janonio g. 11F-1, Kelmė",
-     "url": "https://www.rkl.lt/rungtynes/2907100/"
-    },
-    {
-     "date": "2027-01-15",
-     "time": "19:00",
      "home": "Tauragės „Tauragė-2“",
      "away": "Klaipėdos „VKKM-Neptūnas“",
      "venue": "Bastilijos sporto kompleksas Gaurės g. 27A, Tauragė",
      "url": "https://www.rkl.lt/rungtynes/2907102/"
+    },
+    {
+     "date": "2027-01-15",
+     "time": "19:00",
+     "home": "KK Kelmė",
+     "away": "Šiaulių KA „Saulė-ŠSG“",
+     "venue": "Kelmės sporto centras Janonio g. 11F-1, Kelmė",
+     "url": "https://www.rkl.lt/rungtynes/2907100/"
     },
     {
      "date": "2027-01-15",
@@ -2342,6 +2342,14 @@
     {
      "date": "2027-01-15",
      "time": "19:00",
+     "home": "Panevėžio sporto centras",
+     "away": "Kauno technologijos universitetas",
+     "venue": "Durpyno daugiafunkcinė sporto salė Durpyno g. 3A, Panevėžys",
+     "url": "https://www.rkl.lt/rungtynes/2907187/"
+    },
+    {
+     "date": "2027-01-15",
+     "time": "19:00",
      "home": "Telšių SRC",
      "away": "KA „Žalgiris-Nordclinic“",
      "venue": "Telšių SRC Birutės g. 60, Telšiai",
@@ -2354,14 +2362,6 @@
      "away": "Skuodo „KKSC-Kuršasta“",
      "venue": "Šilutės sporto centras Gluosnių g. 13B, Šilutė",
      "url": "https://www.rkl.lt/rungtynes/2907184/"
-    },
-    {
-     "date": "2027-01-15",
-     "time": "19:00",
-     "home": "Panevėžio sporto centras",
-     "away": "Kauno technologijos universitetas",
-     "venue": "Durpyno daugiafunkcinė sporto salė Durpyno g. 3A, Panevėžys",
-     "url": "https://www.rkl.lt/rungtynes/2907187/"
     },
     {
      "date": "2027-01-16",
@@ -5133,7 +5133,7 @@
      "time": "18:00",
      "home": "Sostinės KM I - DS1",
      "away": "Utenos DSC",
-     "venue": "Vilniaus Gabijos progimn.",
+     "venue": "Pilaitės gimnazija",
      "url": "https://mkl.lt/league/633/game/5237676?seasonId=132902"
     },
     {
