@@ -1,24 +1,8 @@
 {
- "updated": "2026-12-30T09:32:28.944Z",
+ "updated": "2026-12-31T09:36:57.402Z",
  "leagues": {
   "RKL": {
    "A divizionas": [
-    {
-     "date": "2026-12-30",
-     "time": "19:00",
-     "home": "Kauno „Žalgiris-3“",
-     "away": "BC „Sendvaris-Gargždai“",
-     "venue": "Kauno krepšinio akademija „Žalgiris“ Pašilės g. 41, Kaunas",
-     "url": "https://www.rkl.lt/rungtynes/2913746/"
-    },
-    {
-     "date": "2026-12-30",
-     "time": "19:30",
-     "home": "Vilniaus „Rytas-MRU“",
-     "away": "Šilalės „Lūšis“",
-     "venue": "Active Vilnius Arena Ozo g. 14A, Vilnius",
-     "url": "https://www.rkl.lt/rungtynes/2913730/"
-    },
     {
      "date": "2027-01-03",
      "time": "14:00",
@@ -1266,6 +1250,14 @@
      "away": "Kazlų Rūdos SC „Ataka-Danilus“",
      "venue": "Joniškio „Saulės“ pagrindinė mokykla Livonijos g. 6, Joniškis",
      "url": "https://www.rkl.lt/rungtynes/2913906/"
+    },
+    {
+     "date": "2027-03-21",
+     "time": "19:30",
+     "home": "Vilniaus „Rytas-MRU“",
+     "away": "Šilalės „Lūšis“",
+     "venue": "Active Vilnius Arena Ozo g. 14A, Vilnius",
+     "url": "https://www.rkl.lt/rungtynes/2913730/"
     }
    ],
    "B divizionas, A grupė": [
@@ -2342,6 +2334,14 @@
     {
      "date": "2027-01-15",
      "time": "19:00",
+     "home": "„Domeikava-Ekotroba“",
+     "away": "Klaipėdos Universitetas-KKM",
+     "venue": "KTU Chemijos rūmų sporto salė Radvilėnų pl. 19, Kaunas",
+     "url": "https://www.rkl.lt/rungtynes/2907180/"
+    },
+    {
+     "date": "2027-01-15",
+     "time": "19:00",
      "home": "Telšių SRC",
      "away": "KA „Žalgiris-Nordclinic“",
      "venue": "Telšių SRC Birutės g. 60, Telšiai",
@@ -2362,14 +2362,6 @@
      "away": "Kauno technologijos universitetas",
      "venue": "Durpyno daugiafunkcinė sporto salė Durpyno g. 3A, Panevėžys",
      "url": "https://www.rkl.lt/rungtynes/2907187/"
-    },
-    {
-     "date": "2027-01-16",
-     "time": "14:00",
-     "home": "„Domeikava-Ekotroba“",
-     "away": "Klaipėdos Universitetas-KKM",
-     "venue": "KTU Chemijos rūmų sporto salė Radvilėnų pl. 19, Kaunas",
-     "url": "https://www.rkl.lt/rungtynes/2907180/"
     },
     {
      "date": "2027-01-22",
@@ -2414,14 +2406,6 @@
     {
      "date": "2027-01-29",
      "time": "19:00",
-     "home": "Šilutės „Šilutė-Banduva“",
-     "away": "Klaipėdos Universitetas-KKM",
-     "venue": "Šilutės sporto centras Gluosnių g. 13B, Šilutė",
-     "url": "https://www.rkl.lt/rungtynes/2907205/"
-    },
-    {
-     "date": "2027-01-29",
-     "time": "19:00",
      "home": "Panevėžio sporto centras",
      "away": "KA „Žalgiris-Nordclinic“",
      "venue": "Durpyno daugiafunkcinė sporto salė Durpyno g. 3A, Panevėžys",
@@ -2434,6 +2418,14 @@
      "away": "Skuodo „KKSC-Kuršasta“",
      "venue": "KTU Chemijos rūmų sporto salė Radvilėnų pl. 19, Kaunas",
      "url": "https://www.rkl.lt/rungtynes/2907211/"
+    },
+    {
+     "date": "2027-01-31",
+     "time": "13:00",
+     "home": "Šilutės „Šilutė-Banduva“",
+     "away": "Klaipėdos Universitetas-KKM",
+     "venue": "Šilutės sporto centras Gluosnių g. 13B, Šilutė",
+     "url": "https://www.rkl.lt/rungtynes/2907205/"
     },
     {
      "date": "2027-02-05",
@@ -3203,14 +3195,6 @@
      "url": "https://mkl.lt/league/573/game/5238450?seasonId=132906"
     },
     {
-     "date": "2027-01-10",
-     "time": "13:00",
-     "home": "Šiaulių KA „Saulė“ I - ŠSG",
-     "away": "VKKM I-Neptūnas",
-     "venue": "AB \"Šiaulių energija\"",
-     "url": "https://mkl.lt/league/573/game/5238466?seasonId=132906"
-    },
-    {
      "date": "2027-01-12",
      "time": "18:15",
      "home": "Vilniaus KM I - Coral Travel",
@@ -3249,6 +3233,14 @@
      "away": "Telšių SRC I",
      "venue": "Lietuvos policijos mokykla",
      "url": "https://mkl.lt/league/573/game/5238462?seasonId=132906"
+    },
+    {
+     "date": "2027-01-17",
+     "time": "13:00",
+     "home": "Šiaulių KA „Saulė“ I - ŠSG",
+     "away": "VKKM I-Neptūnas",
+     "venue": "AB \"Šiaulių energija\"",
+     "url": "https://mkl.lt/league/573/game/5238466?seasonId=132906"
     },
     {
      "date": "2027-01-23",
@@ -3357,14 +3349,6 @@
     {
      "date": "2027-02-09",
      "time": "18:30",
-     "home": "VKKM I-Neptūnas",
-     "away": "Sostinės KM I - Sportland",
-     "venue": "V.Knašiaus KM",
-     "url": "https://mkl.lt/league/573/game/5238480?seasonId=132906"
-    },
-    {
-     "date": "2027-02-09",
-     "time": "18:30",
      "home": "KA „Žalgiris“ I - Paradis Liftai",
      "away": "Nacionalinė KA II",
      "venue": "Kauno KA \"Žalgiris\" (2 salė)",
@@ -3417,6 +3401,14 @@
      "away": "Sostinės KM II - Knauf",
      "venue": "AB \"Šiaulių energija\"",
      "url": "https://mkl.lt/league/573/game/5238490?seasonId=132906"
+    },
+    {
+     "date": "2027-02-21",
+     "time": "14:00",
+     "home": "VKKM I-Neptūnas",
+     "away": "Sostinės KM I - Sportland",
+     "venue": "V.Knašiaus KM",
+     "url": "https://mkl.lt/league/573/game/5238480?seasonId=132906"
     },
     {
      "date": "2027-02-23",
@@ -3758,7 +3750,7 @@
     },
     {
      "date": "2027-01-13",
-     "time": "16:30",
+     "time": "18:30",
      "home": "VKKM I-Neptūnas",
      "away": "VKKM II-Neptūnas",
      "venue": "V.Knašiaus KM",
@@ -4994,14 +4986,6 @@
     },
     {
      "date": "2027-01-23",
-     "time": "13:00",
-     "home": "KA „Žalgiris“ I - Nordclinic",
-     "away": "Utenos DSC",
-     "venue": "Kauno KA \"Žalgiris\" (1 salė)",
-     "url": "https://mkl.lt/league/633/game/5237668?seasonId=132902"
-    },
-    {
-     "date": "2027-01-23",
      "time": "14:00",
      "home": "VKKM I - Neptūnas",
      "away": "Nacionalinė KA I",
@@ -5023,6 +5007,14 @@
      "away": "Sostinės KM II - Darmantas",
      "venue": "Vilniaus Gabijos progimn.",
      "url": "https://mkl.lt/league/633/game/5237662?seasonId=132902"
+    },
+    {
+     "date": "2027-01-28",
+     "time": "17:00",
+     "home": "KA „Žalgiris“ I - Nordclinic",
+     "away": "Utenos DSC",
+     "venue": "Kauno KA \"Žalgiris\" (1 salė)",
+     "url": "https://mkl.lt/league/633/game/5237668?seasonId=132902"
     },
     {
      "date": "2027-02-02",
@@ -6588,20 +6580,20 @@
      "url": "https://mkl.lt/league/8033/game/5238927?seasonId=132900"
     },
     {
-     "date": "2027-01-09",
-     "time": "14:00",
-     "home": "VKKM I-Neptūnas",
-     "away": "KA „Žalgiris“ II",
-     "venue": "V.Knašiaus KM",
-     "url": "https://mkl.lt/league/8033/game/5238915?seasonId=132900"
-    },
-    {
      "date": "2027-01-12",
      "time": "15:30",
      "home": "KA „Žalgiris“ I",
      "away": "Alytaus SC",
      "venue": "Kauno KA \"Žalgiris\" (1 salė)",
      "url": "https://mkl.lt/league/8033/game/5238938?seasonId=132900"
+    },
+    {
+     "date": "2027-01-13",
+     "time": "16:30",
+     "home": "VKKM I-Neptūnas",
+     "away": "KA „Žalgiris“ II",
+     "venue": "V.Knašiaus KM",
+     "url": "https://mkl.lt/league/8033/game/5238915?seasonId=132900"
     },
     {
      "date": "2027-01-14",
@@ -6621,10 +6613,10 @@
     },
     {
      "date": "2027-01-16",
-     "time": "11:00",
+     "time": "13:00",
      "home": "KA „Žalgiris“ II",
      "away": "VKKM I-Neptūnas",
-     "venue": "Kauno KA \"Žalgiris\" (1 salė)",
+     "venue": "Kauno KA \"Žalgiris\" (2 salė)",
      "url": "https://mkl.lt/league/8033/game/5238936?seasonId=132900"
     },
     {
